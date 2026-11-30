@@ -6,7 +6,7 @@
 
 ## 流程
 
-每六小时检查正式 Release 对应 Git 标签 → 锁定完整提交号的 Chromium 镜像及 amd64 摘要
+每天检查正式 Release 对应 Git 标签 → 锁定完整提交号的 Chromium 镜像及 amd64 摘要
 → Runner 新装/真实旧包升级/Redis 缓存/Chromium 测试 → 官方镜像转存 → LPK
 → 官方商店审核与独立 GitHub Release → 提交状态锁。
 
@@ -29,7 +29,7 @@ GitHub 元数据读取依赖 `lazycat-action >= v1.10.0`。执行器保管 Runne
 
 Actions → **Update RSSHub for LazyCat** → Run workflow，选择 `main`。
 保留 `dry-run` 查看计划；取消勾选后才真实执行。
-北京时间约 **02:53、08:53、14:53、20:53** 检查，GitHub 可能延迟或跳过繁忙时段。
+北京时间约 **08:53** 检查，GitHub 可能延迟或跳过繁忙时段。
 
 ## 特殊版本规则
 

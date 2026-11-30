@@ -13,8 +13,8 @@ on:
       - package.yml
       - icon.png
   schedule:
-    # Every six hours; Beijing 02:53 / 08:53 / 14:53 / 20:53 (may be delayed).
-    - cron: '53 */6 * * *'
+    # 每天北京时间 08:53 检查。
+    - cron: '53 0 * * *'
   workflow_dispatch:
     inputs:
       dry-run:
