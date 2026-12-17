@@ -73,10 +73,11 @@ def main():
             time.sleep(2)
         raise RuntimeError('RSSHub did not start')
     def feed(url,phase='baseline',cached=False):
-        with urllib.request.urlopen(url+'/',timeout=20) as r:assert r.status==200
+        headers={'Host':'rsshub.lazycat.local'}
+        with urllib.request.urlopen(urllib.request.Request(url+'/',headers=headers),timeout=20) as r:assert r.status==200
         target=urllib.parse.quote('http://fixture:8080/items?phase='+phase,safe='')
         rules=urllib.parse.quote('title=RSSHub adapter fixture&itemTitle=title&itemLink=link&itemDesc=description',safe='')
-        with urllib.request.urlopen(url+'/rsshub/transform/json/'+target+'/'+rules,timeout=60) as r:
+        with urllib.request.urlopen(urllib.request.Request(url+'/rsshub/transform/json/'+target+'/'+rules,headers=headers),timeout=60) as r:
             if cached:assert r.headers.get('RSSHub-Cache-Status')=='HIT','Expected actual cached feed'
             raw=r.read()
         document=ET.fromstring(raw)
