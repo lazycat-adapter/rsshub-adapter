@@ -1,108 +1,48 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8886
-    ref: refs/tags/v2026.12.17-8886.g17000aa
-    revision: 17000aa0ebba78ef96014590174a7579eba51362
-    tag: v2026.12.17-8886.g17000aa
-fingerprint: sha256:1e36ae0e9b719837902ddc5698c06687cf0756a712412510526d96e050f0040f
-status: submitted
+    version: 2026.12.8888
+    ref: refs/tags/v2026.12.17-8888.g5cf556b
+    revision: 5cf556b0cb05b3dcf4afc7e128dd6d3a831a49ce
+    tag: v2026.12.17-8888.g5cf556b
+fingerprint: sha256:f65e7e5e0def07a77a3690ad906085e342ac248203344d7360aedd62ed17028f
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-17000aa0ebba78ef96014590174a7579eba51362@sha256:f2754ef4e7ee903309991eae385651d617bb2dcc190cf21d9ec20dc9ffdbf35a
-      source_digest: sha256:f2754ef4e7ee903309991eae385651d617bb2dcc190cf21d9ec20dc9ffdbf35a
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:2c8f0f9e898735aa
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-5cf556b0cb05b3dcf4afc7e128dd6d3a831a49ce@sha256:d90ba1ff5ee3f30132e209db49651aaff15131276b7a6cb5cf85d8e3fd3e200b
+      source_digest: sha256:d90ba1ff5ee3f30132e209db49651aaff15131276b7a6cb5cf85d8e3fd3e200b
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:b19e34a3f6ff58bb
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8886
-    lpk_sha256: 9c42b47d5516793d91384430a830fa36e80ad0c6d5dedcd9ab5299bfa0e54e11
+    version: 2026.12.8888
+    lpk_sha256: 74f71aa7d0a03342ae0c5ac1532220e551d499e23c37778399454794ab476097
     changelog: |-
-        RSSHub update: v2026.12.17-8886.g17000aa
+        RSSHub update: v2026.12.17-8888.g5cf556b
 
-        Upstream changes since cf95739 (550 commits; up to 80 recent non-merge changes):
-        - fix(route/landiannews): clean up related posts block in article content (#24254) (17000aa0e)
-        - fix(route/idaily): bring back the /idaily/today path (403bd76f5)
-        - feat(route): add unitree news (#24267) (704dd015c)
-        - fix(route/x6d): skip sponsored links on the homepage (129e1b31f)
-        - fix(route/hupu): keep images and dates in the hot lists (129b1042f)
-        - chore: fix zram setup on aws-hosted runners (#24266) (522a3fae7)
-        - fix(route/telegram): stop paused media streams from blocking other downloads (#24253) (fb8e920e4)
-        - fix(route/apnews): date the topic items (2bc6456af)
-        - fix(route/appleinsider): read the redesigned category pages (5acf799c6)
-        - fix(route/nhk): date the English news and shorten its list (7205b468d)
-        - fix(route/showstart): allow events without a style (38fbcef3c)
-        - fix(route/logrocket): request the canonical category URL (97bd8e272)
-        - fix(route/anthropic): follow the red team posts to the research site (0fdf4bfb7)
-        - chore(deps-dev): bump eslint-plugin-unicorn from 80.0.0 to 81.0.1 (#24258) (8dd20a2d0)
-        - chore: fix label race (879c07ab9)
-        - chore(deps): bump http-cookie-agent from 8.0.0 to 9.0.0 (#24259) (00a6cf068)
-        - chore(nix): update dependencies hash to sha256-A8y7MtD6CydOGdiGDfQpppJkObJ9jlZj5tFe2hN+s+o= (c4b156c91)
-        - chore(deps): bump devenv from `228d422` to `563b011` in the nix group (#24264) (2d4c53433)
-        - chore(deps): bump teleproto from 1.236.0 to 1.237.0 (#24260) (1e04905a0)
-        - chore(deps): bump tsx from 4.23.15 to 4.23.16 (#24261) (0de9c9ed1)
-        - chore(deps): bump tldts from 7.6.7 to 7.6.8 (#24262) (45eebea5c)
-        - chore(deps-dev): bump discord-api-types from 0.38.62 to 0.38.63 (#24263) (248c31b64)
-        - chore(deps-dev): bump tsrs (#24257) (1d0620cba)
-        - chore(deps): bump hono from 5.0.1 to 5.0.2 in the hono group (#24255) (a1f1f22f8)
-        - chore(deps): bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#24256) (648d2be43)
-        - fix(route/c114): update roll selectors for the new list template (fa0d8defe)
-        - fix(route/mihoyo): drop the retired sub-rankings (47b5d5985)
-        - fix(route/gov/mof): follow the debt department to its new site (6b0019fac)
-        - fix(route/slowmist): limit the articles fetched per request (86fc3d359)
-        - fix(route/36kr): pass the WAF check on channel pages (747a204a6)
-        - fix(worker): stop sending sec-fetch-site none along with a referer (d53945328)
-        - fix(route/v2rayshare): follow the site to its new domain (950ec98bc)
-        - fix(route/tvb): switch news to the current site API (72ea3a44b)
-        - fix(route/gov/zhengce): read the policy library from its search API (157ef638f)
-        - fix(route/jpxgmn): limit the galleries fetched per request (9c8d5dd1b)
-        - fix(route/36kr): pass the WAF check on article pages (03e0cf006)
-        - fix(route/tiktok): answer the WAF challenge with the same user agent (de229ba95)
-        - fix(route/juejin): answer the WAF challenge with the same user agent (9d4682f6d)
-        - feat(route): add South Seattle Emerald (#24243) (475549522)
-        - chore: disable type checking in oxlint (203485464)
-        - chore(nix): update dependencies hash to sha256-ql5efrpxjoYJNSsyXf6xiQzca9ddyUI1JrWf2Gv0Nek= (0ea87e086)
-        - chore(deps): bump the nix group with 2 updates (#24252) (9ea33e7f4)
-        - chore(deps-dev): bump the cloudflare group across 1 directory with 2 updates (#24245) (63409de61)
-        - chore(deps): bump re2js from 2.10.0 to 2.11.0 (#24251) (e05ff3712)
-        - chore(deps): bump patchright from 1.65.2 to 1.66.0 (#24250) (45dba9e47)
-        - chore(deps): bump @sentry/node from 11.26.0 to 11.27.0 (#24247) (b64f0d8be)
-        - chore(deps-dev): bump eslint from 10.16.0 to 10.17.0 in the eslint group (#24246) (b6aefb44f)
-        - chore(deps): bump tldts from 7.6.6 to 7.6.7 (#24249) (5a9dacb17)
-        - chore(deps): bump tough-cookie from 6.1.0 to 6.1.1 (#24248) (05d936e6b)
-        - fix(core): limit full request paths in home page debug info (#24244) (140b6f45a)
-        - fix(route/twitter): read itemContent entries on x.com's logged-out pages (073644e3b)
-        - fix(route/behance): look up projects by oid (86c4f5920)
-        - fix(route/wallstreetcn): allow a day without earnings reports (6229aae2f)
-        - docs: remove Swiftproxy sponsor from README (#24242) (72d562910)
-        - fix(route/gamersky): keep list items whose article was taken down (6504e36ab)
-        - chore(deps-dev): bump rolldown from 1.4.0 to 1.5.0 (#24228) (1e048ec87)
-        - chore(deps-dev): use native network inspection (#24234) (6886ddff3)
-        - chore(deps-dev): bump the cloudflare group across 1 directory with 4 updates (#24225) (10d62a57c)
-        - chore(nix): update dependencies hash to sha256-AZBwt9lRtlcePNlU34SqQIFS0CaABcausUaIZQI0lb4= (d5a79a58f)
-        - chore(deps): bump the nix group with 2 updates (#24241) (6a0c8b74a)
-        - chore(deps-dev): bump knip from 6.53.0 to 6.55.0 (#24233) (875784edc)
-        - chore(deps): bump patchright from 1.64.3 to 1.65.2 (#24237) (1206ed557)
-        - chore(deps): bump jsdom from 31.0.1 to 31.2.0 (#24230) (67562786c)
-        - chore(deps): bump @sentry/node from 11.24.0 to 11.26.0 (#24231) (ebf42e73f)
-        - chore(deps): bump @notionhq/client from 5.34.0 to 5.35.0 (#24238) (f60379f3c)
-        - chore(deps): bump @googleapis/youtube from 40.1.1 to 42.0.0 (#24235) (6a0121045)
-        - chore(deps): bump lru-cache from 11.5.4 to 11.6.0 (#24239) (e8e510530)
-        - chore(deps-dev): bump tsdown from 0.23.8 to 0.23.10 (#24232) (1a85c3fe6)
-        - chore(deps): bump query-string from 10.0.0 to 10.0.1 (#24229) (e24a7c7d6)
-        - chore(deps): bump temml from 0.14.0 to 0.14.1 (#24240) (9157ba18f)
-        - chore(deps-dev): bump @types/node from 26.6.11 to 26.6.12 (#24236) (db325c6d9)
-        - chore(deps-dev): bump tsrs (#24227) (8c4969db7)
-        - chore(deps): bump the hono group with 2 updates (#24226) (64e5fc2d2)
-        - fix(route/xiaoheihe): read the renamed DLC and price fields in free games (98d48efe2)
-        - fix(route/bilibili): list every failed source in the user video error (#24224) (86e92edcb)
-        - fix(route/xiaoheihe): sign free game requests like the other routes (07a1e2e68)
-        - fix(route/qianzhan): keep the ranking when an article has no author (53080af68)
-        - fix(route/bbc): skip sport promos linking off the BBC (e71adaed3)
-        - fix(route/bbc): read page data containing line separators (a1d6a4e9a)
-        - fix(route/163): drop repeated articles from news rankings (e0c68f63b)
+        Upstream changes since 17000aa (20 commits; up to 80 recent non-merge changes):
+        - test(ofetch): bind the redirect test server to 127.0.0.1 (5cf556b0c)
+        - fix(route/newseed): parse dates as Beijing time (76fae5269)
+        - fix(route/nintendo): read eShop JP dates as Japan time (ef7cc6b30)
+        - fix(route/wenxuecity): read times as US Pacific time (68f3dc652)
+        - fix(route/vom): read article times as Mongolia time (b25dc2442)
+        - fix(route/aibase): read times as Beijing time (296f31d39)
+        - fix(route/gelonghui): read relative dates as Beijing time (9bf71e3ff)
+        - fix(route/bilibili): read partition ranking upload times as Beijing time (a7d7fa1d4)
+        - fix(route/ajmide): read post times as Beijing time (8081c2fe2)
+        - fix(route/jrj): read article times as Beijing time (183bdc0db)
+        - test(cache): wait for the redis connection instead of a fixed delay (07545f9b8)
+        - fix(route/github): omit the compare link when pulse has no commits (dba4f1d7f)
+        - fix(route/txrjy): keep the source of emoji images (c838a28b0)
+        - fix(route/nextapple): replace placeholder images with the real ones (4519818a4)
+        - fix(route/thehindu): replace spacer images with the real ones (c74de3103)
+        - fix(route/famitsu): link related news without a url (1d6bdcdcd)
+        - fix(route/douban): read topic photos from the image field (56527337a)
+        - fix(route/sspai): load member-only articles in author feeds (f10c03f63)
+        - fix(route/counter-strike): show images with clan placeholders (8295837c0)
+        - fix(route/steam): show images in the new img tag format (d58b17751)
 
-        https://github.com/DIYgod/RSSHub/compare/cf957392f2d1a42085f182fca83caa6e7a293359...17000aa0ebba78ef96014590174a7579eba51362
-packaged_at: 2026-12-17T04:27:33.020832291Z
+        https://github.com/DIYgod/RSSHub/compare/17000aa0ebba78ef96014590174a7579eba51362...5cf556b0cb05b3dcf4afc7e128dd6d3a831a49ce
+packaged_at: 2026-12-17T06:45:11.933138939Z
 reviews:
     - id: 22676
       source:
