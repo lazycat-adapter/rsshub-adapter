@@ -13,7 +13,7 @@ import urllib.request
 from github_api import github_json
 
 DIGEST = re.compile(r'sha256:[a-f0-9]{64}')
-TAG = re.compile(r'v([0-9]{4})\.([0-9]{2})\.([0-9]{2})-([0-9]+)\.([a-f0-9]{7})')
+TAG = re.compile(r'v([0-9]{4})\.([0-9]{1,2})\.([0-9]{1,2})-([0-9]+)\.g?([a-f0-9]{7})')
 ROOT = Path(__file__).resolve().parents[1]
 ACCEPT = ', '.join(('application/vnd.oci.image.index.v1+json','application/vnd.oci.image.manifest.v1+json','application/vnd.docker.distribution.manifest.list.v2+json','application/vnd.docker.distribution.manifest.v2+json'))
 API='https://api.github.com/repos/DIYgod/RSSHub'

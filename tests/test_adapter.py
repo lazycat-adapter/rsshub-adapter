@@ -18,6 +18,12 @@ class ReleaseTests(unittest.TestCase):
         sha = '4be79cd40cae69ce68b7837f927b63cdab7be719'
         tag = 'v2026.11.06-8596.4be79cd'
         self.assertEqual(upstream.release_identity(tag, sha), ('2026.11.8596', 'ghcr.io/diygod/rsshub:chromium-bundled-' + sha))
+        sha2 = '17000aa' + '0' * 33
+        tag2 = 'v2026.12.17-8886.g17000aa'
+        self.assertEqual(upstream.release_identity(tag2, sha2), ('2026.12.8886', 'ghcr.io/diygod/rsshub:chromium-bundled-' + sha2))
+        sha3 = '708a51a' + '0' * 33
+        tag3 = 'v2026.12.6-8823.g708a51a'
+        self.assertEqual(upstream.release_identity(tag3, sha3), ('2026.12.8823', 'ghcr.io/diygod/rsshub:chromium-bundled-' + sha3))
 
     def test_rejects_unrelated_commit_and_prereleases(self):
         for tag, sha in [('v2026.11.06-8596.1111111', 'a'*40), ('v2026.11.06-8596.aaaaaaa-beta', 'a'*40), ('latest', 'a'*40)]:

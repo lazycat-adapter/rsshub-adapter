@@ -15,8 +15,8 @@ source:
     # x.y.z releases. The suffix is NOT a prerelease. Map year.month.run_number
     # to SemVer, compare numerically (9 < 10), preserve full tag and peeled SHA.
     # Match precisely; never fall back to master/latest/daily mutable images.
-    tag_regex: '^v[0-9]{4}\.[0-9]{2}\.[0-9]{2}-[0-9]+\.[a-f0-9]{7}$'
-    version_regex: '^v(?P<version>(?P<year>[0-9]{4})\.(?P<month>[0-9]{2})\.[0-9]{2}-(?P<build>[0-9]+)\.[a-f0-9]{7})$'
+    tag_regex: '^v[0-9]{4}\.[0-9]{1,2}\.[0-9]{1,2}-[0-9]+\.g?[a-f0-9]{7}$'
+    version_regex: '^v(?P<version>(?P<year>[0-9]{4})\.(?P<month>[0-9]{1,2})\.[0-9]{1,2}-(?P<build>[0-9]+)\.g?[a-f0-9]{7})$'
     version_template: '{year}.{month}.{build}'
 changelog:
   mode: command
@@ -50,6 +50,8 @@ stores:
     create_if_missing: false
     skip_if_version_exists: true
     continue_if_newer_version: true
+    changelog_locales:
+      - en
     retry:
       enabled: true
       max_attempts: 5

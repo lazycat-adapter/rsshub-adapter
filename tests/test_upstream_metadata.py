@@ -17,11 +17,11 @@ class MetadataTests(unittest.TestCase):
             self.assertEqual(upstream.tag_revision(tag,directory),sha)
 
     def test_published_release_requires_managed_metadata_and_rejects_prerelease(self):
-        tag='v2026.11.06-8596.4be79cd'
-        with patch.object(upstream,'github_json',return_value={'tag_name':tag,'draft':False,'prerelease':False}):
-            self.assertEqual(upstream.published_release(tag)['tag_name'],tag)
-        with patch.object(upstream,'github_json',return_value={'tag_name':tag,'draft':False,'prerelease':True}):
-            with self.assertRaises(ValueError):upstream.published_release(tag)
+        for tag in ('v2026.11.06-8596.4be79cd', 'v2026.12.17-8886.g17000aa', 'v2026.12.6-8823.g708a51a'):
+            with patch.object(upstream,'github_json',return_value={'tag_name':tag,'draft':False,'prerelease':False}):
+                self.assertEqual(upstream.published_release(tag)['tag_name'],tag)
+            with patch.object(upstream,'github_json',return_value={'tag_name':tag,'draft':False,'prerelease':True}):
+                with self.assertRaises(ValueError):upstream.published_release(tag)
 
     def test_selected_release_rejects_changed_full_revision_with_same_short_prefix(self):
         tag='v2026.11.06-8596.4be79cd';sha='4be79cd'+'a'*33
