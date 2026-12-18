@@ -1,48 +1,34 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8888
-    ref: refs/tags/v2026.12.17-8888.g5cf556b
-    revision: 5cf556b0cb05b3dcf4afc7e128dd6d3a831a49ce
-    tag: v2026.12.17-8888.g5cf556b
-fingerprint: sha256:f65e7e5e0def07a77a3690ad906085e342ac248203344d7360aedd62ed17028f
-status: submitted
+    version: 2026.12.8890
+    ref: refs/tags/v2026.12.17-8890.g430a9f0
+    revision: 430a9f000c971f04d31315e42fb3630d7a20d6d9
+    tag: v2026.12.17-8890.g430a9f0
+fingerprint: sha256:d857076228e89e2b1575272c9b9d78b735bb67d344cb95ccedc7659194129d91
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-5cf556b0cb05b3dcf4afc7e128dd6d3a831a49ce@sha256:d90ba1ff5ee3f30132e209db49651aaff15131276b7a6cb5cf85d8e3fd3e200b
-      source_digest: sha256:d90ba1ff5ee3f30132e209db49651aaff15131276b7a6cb5cf85d8e3fd3e200b
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:b19e34a3f6ff58bb
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-430a9f000c971f04d31315e42fb3630d7a20d6d9@sha256:2f1da8e3e681025d3741f87683a43b3e3c937343ea73a4e69e2bd51bedaf64f9
+      source_digest: sha256:2f1da8e3e681025d3741f87683a43b3e3c937343ea73a4e69e2bd51bedaf64f9
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:b3a0877a305aaa2c
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8888
-    lpk_sha256: 74f71aa7d0a03342ae0c5ac1532220e551d499e23c37778399454794ab476097
+    version: 2026.12.8890
+    lpk_sha256: 29c0eca6a1ff08b9b5723f8155e1b04b8d6f9a60893973228ed9072ceef58670
     changelog: |-
-        RSSHub update: v2026.12.17-8888.g5cf556b
+        RSSHub update: v2026.12.17-8890.g430a9f0
 
-        Upstream changes since 17000aa (20 commits; up to 80 recent non-merge changes):
-        - test(ofetch): bind the redirect test server to 127.0.0.1 (5cf556b0c)
-        - fix(route/newseed): parse dates as Beijing time (76fae5269)
-        - fix(route/nintendo): read eShop JP dates as Japan time (ef7cc6b30)
-        - fix(route/wenxuecity): read times as US Pacific time (68f3dc652)
-        - fix(route/vom): read article times as Mongolia time (b25dc2442)
-        - fix(route/aibase): read times as Beijing time (296f31d39)
-        - fix(route/gelonghui): read relative dates as Beijing time (9bf71e3ff)
-        - fix(route/bilibili): read partition ranking upload times as Beijing time (a7d7fa1d4)
-        - fix(route/ajmide): read post times as Beijing time (8081c2fe2)
-        - fix(route/jrj): read article times as Beijing time (183bdc0db)
-        - test(cache): wait for the redis connection instead of a fixed delay (07545f9b8)
-        - fix(route/github): omit the compare link when pulse has no commits (dba4f1d7f)
-        - fix(route/txrjy): keep the source of emoji images (c838a28b0)
-        - fix(route/nextapple): replace placeholder images with the real ones (4519818a4)
-        - fix(route/thehindu): replace spacer images with the real ones (c74de3103)
-        - fix(route/famitsu): link related news without a url (1d6bdcdcd)
-        - fix(route/douban): read topic photos from the image field (56527337a)
-        - fix(route/sspai): load member-only articles in author feeds (f10c03f63)
-        - fix(route/counter-strike): show images with clan placeholders (8295837c0)
-        - fix(route/steam): show images in the new img tag format (d58b17751)
+        Upstream changes since 5cf556b (6 commits; up to 80 recent non-merge changes):
+        - feat(route/pitchfork): add Pitchfork latest articles route (#24273) (430a9f000)
+        - fix(route/jin10): use data.title and strip HTML tags from titles (#24272) (558a4f387)
+        - chore(deps-dev): bump knip from 6.55.0 to 6.56.0 (#24268) (044b43a34)
+        - chore(deps): bump jsdom from 31.2.0 to 31.3.0 (#24271) (0e02b7bc3)
+        - chore(deps-dev): bump eslint-plugin-unicorn from 81.0.1 to 81.0.2 (#24270) (42ff8ee07)
+        - chore(deps): bump imapflow from 2.12.2 to 2.12.4 (#24269) (139825772)
 
-        https://github.com/DIYgod/RSSHub/compare/17000aa0ebba78ef96014590174a7579eba51362...5cf556b0cb05b3dcf4afc7e128dd6d3a831a49ce
-packaged_at: 2026-12-17T06:45:11.933138939Z
+        https://github.com/DIYgod/RSSHub/compare/5cf556b0cb05b3dcf4afc7e128dd6d3a831a49ce...430a9f000c971f04d31315e42fb3630d7a20d6d9
+packaged_at: 2026-12-18T06:00:52.287363212Z
 reviews:
     - id: 22676
       source:
@@ -384,10 +370,11 @@ reviews:
       fingerprint: sha256:1e36ae0e9b719837902ddc5698c06687cf0756a712412510526d96e050f0040f
       application_version: 2026.12.8886
       lpk_sha256: 9c42b47d5516793d91384430a830fa36e80ad0c6d5dedcd9ab5299bfa0e54e11
-      status: waiting
+      status: canceled
+      reason: 开发者提交新的审核，系统自动取消旧审核
       created_at: 2026-12-17T04:27:50.793Z
       submitted_at: 2026-12-17T04:27:50.939618493Z
-      checked_at: 2026-12-17T04:27:50.939619235Z
+      checked_at: 2026-12-18T05:58:42.056108471Z
     - id: 25596
       source:
         kind: git
@@ -398,7 +385,7 @@ reviews:
       fingerprint: sha256:f65e7e5e0def07a77a3690ad906085e342ac248203344d7360aedd62ed17028f
       application_version: 2026.12.8888
       lpk_sha256: 74f71aa7d0a03342ae0c5ac1532220e551d499e23c37778399454794ab476097
-      status: waiting
+      status: approved
       created_at: 2026-12-17T06:45:31.422Z
       submitted_at: 2026-12-17T06:45:31.60514769Z
-      checked_at: 2026-12-17T06:45:31.605148101Z
+      checked_at: 2026-12-18T05:58:42.438286247Z
