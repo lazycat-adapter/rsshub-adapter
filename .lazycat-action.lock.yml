@@ -1,46 +1,32 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8895
-    ref: refs/tags/v2026.12.19-8895.g1cd4008
-    revision: 1cd4008597cb46db0ef700870e67b2983baf308f
-    tag: v2026.12.19-8895.g1cd4008
-fingerprint: sha256:cc69726f1dd2f5d174e13559f18a204f475d42ef3c5a1c2cedd4cebb042f07a7
-status: submitted
+    version: 2026.12.8898
+    ref: refs/tags/v2026.12.20-8898.gc87f8c4
+    revision: c87f8c44dbb73ca84f2af72295b35b95fc32ebe9
+    tag: v2026.12.20-8898.gc87f8c4
+fingerprint: sha256:4b9b2ea0f1fb93402c180ee0962e68947853f9a819dd2e12993e62f9bb7d1ab0
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-1cd4008597cb46db0ef700870e67b2983baf308f@sha256:98edb210056ce52955ae1c50b2dcad5a89d420ce4f42f23ad1c66b36ac309d73
-      source_digest: sha256:98edb210056ce52955ae1c50b2dcad5a89d420ce4f42f23ad1c66b36ac309d73
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:bd5c0e926521bcae
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-c87f8c44dbb73ca84f2af72295b35b95fc32ebe9@sha256:291b2df2406f42249477fedd8a27324535013fc1084a7584be9d39099dbec7b0
+      source_digest: sha256:291b2df2406f42249477fedd8a27324535013fc1084a7584be9d39099dbec7b0
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:17d6dab6149a997c
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8895
-    lpk_sha256: 364ef966649e2e43be12493f663d621601196899c916704d5b13757e738281e8
+    version: 2026.12.8898
+    lpk_sha256: 76a147283aa75c42c88ceac578fd4ec685ed7a0a9f9e27b2cc19d035ff23ea04
     changelog: |-
-        RSSHub update: v2026.12.19-8895.g1cd4008
+        RSSHub update: v2026.12.20-8898.gc87f8c4
 
-        Upstream changes since 430a9f0 (18 commits; up to 80 recent non-merge changes):
-        - fix(route/twitter): read posts as a guest when x.com's logged-out pages are empty (1cd400859)
-        - chore: remove CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: 0 (3e421170b)
-        - chore(deps): bump markdown-it from 15.0.3 to 15.1.0 (#24288) (47d01fa09)
-        - fix(route/sfacg): include the novel author in chapter feeds (#24265) (200ccd848)
-        - chore(deps): bump the oxc group across 1 directory with 6 updates (#24283) (adc829270)
-        - chore(nix): update dependencies hash to sha256-9A0obwHO9wS07aGwpDVdeE+ALho1W6UiWBSRR8WLN6Q= (403535f31)
-        - chore(deps): bump ioredis from 6.1.1 to 6.2.0 (#24286) (3728a8023)
-        - chore(deps): bump devenv from `563b011` to `f3e5d21` in the nix group (#24289) (592624ad2)
-        - chore(deps-dev): bump @cloudflare/workers-types (#24280) (5250b3a64)
-        - chore(deps): bump imapflow from 2.12.4 to 2.15.0 (#24287) (822325fd3)
-        - chore(deps): bump @notionhq/client from 5.35.0 to 5.35.2 (#24284) (1cae79c9a)
-        - chore(deps-dev): bump @vercel/nft from 1.11.22 to 1.11.23 (#24285) (7af8bfac9)
-        - chore(deps): bump cachix/install-nix-action from 32.1.0 to 32.1.1 (#24279) (13a04412e)
-        - chore(deps-dev): bump msw from 3.0.10 to 3.0.11 in the msw group (#24282) (30d10cc0b)
-        - chore(deps): bump the hono group with 2 updates (#24281) (ba118a09c)
-        - fix(route/jiuyangongshe): fetch full article content in community (#24278) (cd1ba34ef)
-        - feat(route): add ercc maps (#24277) (c521f8cdb)
-        - docs: add Thordata sponsor to README (376cb8383)
+        Upstream changes since 1cd4008 (4 commits; up to 80 recent non-merge changes):
+        - fix(route/ruancan): read article links from the new list markup (c87f8c44d)
+        - fix(route/8world): resolve article links that are already absolute (8f5640625)
+        - fix(route/bilibili): do not cache the risk control page as an article (050c5bd28)
+        - fix(route/jandan): add the previous page when the newest one is nearly empty (1138b1d08)
 
-        https://github.com/DIYgod/RSSHub/compare/430a9f000c971f04d31315e42fb3630d7a20d6d9...1cd4008597cb46db0ef700870e67b2983baf308f
-packaged_at: 2026-12-19T05:52:26.040393856Z
+        https://github.com/DIYgod/RSSHub/compare/1cd4008597cb46db0ef700870e67b2983baf308f...c87f8c44dbb73ca84f2af72295b35b95fc32ebe9
+packaged_at: 2026-12-20T05:50:59.695236635Z
 reviews:
     - id: 22676
       source:
@@ -411,10 +397,11 @@ reviews:
       fingerprint: sha256:d857076228e89e2b1575272c9b9d78b735bb67d344cb95ccedc7659194129d91
       application_version: 2026.12.8890
       lpk_sha256: 29c0eca6a1ff08b9b5723f8155e1b04b8d6f9a60893973228ed9072ceef58670
-      status: waiting
+      status: canceled
+      reason: 开发者提交新的审核，系统自动取消旧审核
       created_at: 2026-12-18T06:01:13.301Z
       submitted_at: 2026-12-18T06:01:13.429768089Z
-      checked_at: 2026-12-18T06:01:13.42976864Z
+      checked_at: 2026-12-20T05:44:39.635718327Z
     - id: 25693
       source:
         kind: git
@@ -425,7 +412,7 @@ reviews:
       fingerprint: sha256:cc69726f1dd2f5d174e13559f18a204f475d42ef3c5a1c2cedd4cebb042f07a7
       application_version: 2026.12.8895
       lpk_sha256: 364ef966649e2e43be12493f663d621601196899c916704d5b13757e738281e8
-      status: waiting
+      status: approved
       created_at: 2026-12-19T05:52:43.617Z
       submitted_at: 2026-12-19T05:52:43.743220821Z
-      checked_at: 2026-12-19T05:52:43.743221182Z
+      checked_at: 2026-12-20T05:44:40.023407974Z
