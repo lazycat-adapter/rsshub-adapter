@@ -1,32 +1,31 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8898
-    ref: refs/tags/v2026.12.20-8898.gc87f8c4
-    revision: c87f8c44dbb73ca84f2af72295b35b95fc32ebe9
-    tag: v2026.12.20-8898.gc87f8c4
-fingerprint: sha256:4b9b2ea0f1fb93402c180ee0962e68947853f9a819dd2e12993e62f9bb7d1ab0
-status: submitted
+    version: 2026.12.8900
+    ref: refs/tags/v2026.12.20-8900.gb396fa7
+    revision: b396fa7a85df1afbd933d9bd3698885b55edecc1
+    tag: v2026.12.20-8900.gb396fa7
+fingerprint: sha256:ccf28e345b04d34109f63f70d46d834b3dddc50b3bc292b8dcfaf9d76c703f03
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-c87f8c44dbb73ca84f2af72295b35b95fc32ebe9@sha256:291b2df2406f42249477fedd8a27324535013fc1084a7584be9d39099dbec7b0
-      source_digest: sha256:291b2df2406f42249477fedd8a27324535013fc1084a7584be9d39099dbec7b0
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:17d6dab6149a997c
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-b396fa7a85df1afbd933d9bd3698885b55edecc1@sha256:1085c0bd8312c9ceb7b4d71354dbfe981d8e03b179fc586dc4ccc47fcab57bfe
+      source_digest: sha256:1085c0bd8312c9ceb7b4d71354dbfe981d8e03b179fc586dc4ccc47fcab57bfe
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:8290c36ca847af31
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8898
-    lpk_sha256: 76a147283aa75c42c88ceac578fd4ec685ed7a0a9f9e27b2cc19d035ff23ea04
+    version: 2026.12.8900
+    lpk_sha256: 5ebdd2b91ef4f9850dd8513391633a38419888e42bf37de40823a3134685aa34
     changelog: |-
-        RSSHub update: v2026.12.20-8898.gc87f8c4
+        RSSHub update: v2026.12.20-8900.gb396fa7
 
-        Upstream changes since 1cd4008 (4 commits; up to 80 recent non-merge changes):
-        - fix(route/ruancan): read article links from the new list markup (c87f8c44d)
-        - fix(route/8world): resolve article links that are already absolute (8f5640625)
-        - fix(route/bilibili): do not cache the risk control page as an article (050c5bd28)
-        - fix(route/jandan): add the previous page when the newest one is nearly empty (1138b1d08)
+        Upstream changes since c87f8c4 (3 commits; up to 80 recent non-merge changes):
+        - docs(weibo): distinguish video request failures from Live Photo playback issues (#24296) (b396fa7a8)
+        - chore: bump to typescript 7.1 (#24294) (c4f248069)
+        - fix(route/twitter): read the latest posts as a guest with UserOriginalsTimeline (#24293) (f876ddc96)
 
-        https://github.com/DIYgod/RSSHub/compare/1cd4008597cb46db0ef700870e67b2983baf308f...c87f8c44dbb73ca84f2af72295b35b95fc32ebe9
-packaged_at: 2026-12-20T05:50:59.695236635Z
+        https://github.com/DIYgod/RSSHub/compare/c87f8c44dbb73ca84f2af72295b35b95fc32ebe9...b396fa7a85df1afbd933d9bd3698885b55edecc1
+packaged_at: 2026-12-21T06:32:26.152046109Z
 reviews:
     - id: 22676
       source:
@@ -426,7 +425,7 @@ reviews:
       fingerprint: sha256:4b9b2ea0f1fb93402c180ee0962e68947853f9a819dd2e12993e62f9bb7d1ab0
       application_version: 2026.12.8898
       lpk_sha256: 76a147283aa75c42c88ceac578fd4ec685ed7a0a9f9e27b2cc19d035ff23ea04
-      status: waiting
+      status: approved
       created_at: 2026-12-20T05:51:22.899Z
       submitted_at: 2026-12-20T05:51:23.015162409Z
-      checked_at: 2026-12-20T05:51:23.015163098Z
+      checked_at: 2026-12-21T06:30:15.167948619Z
