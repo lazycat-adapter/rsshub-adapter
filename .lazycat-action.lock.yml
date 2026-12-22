@@ -6,7 +6,7 @@ source:
     revision: 250a206705fa9ee545f91100d562bc7c1c0b570f
     tag: v2026.12.22-8907.g250a206
 fingerprint: sha256:80b8b792f1f8792770c9e0ac2c05fd4472056f2bbb7569af0a275b45629f51fa
-status: packaged
+status: submitted
 images:
     - id: rsshub
       source_ref: ghcr.io/diygod/rsshub:chromium-bundled-250a206705fa9ee545f91100d562bc7c1c0b570f@sha256:5ddef824a787f12179165e137643f05a1d43fb86cfd12e87fbc0cef8f9711d6a
@@ -466,3 +466,17 @@ reviews:
       created_at: 2026-12-21T06:32:52.966Z
       submitted_at: 2026-12-21T06:32:53.11606317Z
       checked_at: 2026-12-22T07:06:50.113650199Z
+    - id: 25911
+      source:
+        kind: git
+        version: 2026.12.8907
+        ref: refs/tags/v2026.12.22-8907.g250a206
+        revision: 250a206705fa9ee545f91100d562bc7c1c0b570f
+        tag: v2026.12.22-8907.g250a206
+      fingerprint: sha256:80b8b792f1f8792770c9e0ac2c05fd4472056f2bbb7569af0a275b45629f51fa
+      application_version: 2026.12.8907
+      lpk_sha256: dfd385393895ea8997abd14efba174cc0105b010bdf042cdac7226080f85b65c
+      status: waiting
+      created_at: 2026-12-22T07:11:44.028Z
+      submitted_at: 2026-12-22T07:11:44.195782666Z
+      checked_at: 2026-12-22T07:11:44.195783106Z
