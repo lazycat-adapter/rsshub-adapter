@@ -1,31 +1,54 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8900
-    ref: refs/tags/v2026.12.20-8900.gb396fa7
-    revision: b396fa7a85df1afbd933d9bd3698885b55edecc1
-    tag: v2026.12.20-8900.gb396fa7
-fingerprint: sha256:ccf28e345b04d34109f63f70d46d834b3dddc50b3bc292b8dcfaf9d76c703f03
-status: submitted
+    version: 2026.12.8907
+    ref: refs/tags/v2026.12.22-8907.g250a206
+    revision: 250a206705fa9ee545f91100d562bc7c1c0b570f
+    tag: v2026.12.22-8907.g250a206
+fingerprint: sha256:80b8b792f1f8792770c9e0ac2c05fd4472056f2bbb7569af0a275b45629f51fa
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-b396fa7a85df1afbd933d9bd3698885b55edecc1@sha256:1085c0bd8312c9ceb7b4d71354dbfe981d8e03b179fc586dc4ccc47fcab57bfe
-      source_digest: sha256:1085c0bd8312c9ceb7b4d71354dbfe981d8e03b179fc586dc4ccc47fcab57bfe
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:8290c36ca847af31
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-250a206705fa9ee545f91100d562bc7c1c0b570f@sha256:5ddef824a787f12179165e137643f05a1d43fb86cfd12e87fbc0cef8f9711d6a
+      source_digest: sha256:5ddef824a787f12179165e137643f05a1d43fb86cfd12e87fbc0cef8f9711d6a
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:2f7f04d731425650
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8900
-    lpk_sha256: 5ebdd2b91ef4f9850dd8513391633a38419888e42bf37de40823a3134685aa34
+    version: 2026.12.8907
+    lpk_sha256: dfd385393895ea8997abd14efba174cc0105b010bdf042cdac7226080f85b65c
     changelog: |-
-        RSSHub update: v2026.12.20-8900.gb396fa7
+        RSSHub update: v2026.12.22-8907.g250a206
 
-        Upstream changes since c87f8c4 (3 commits; up to 80 recent non-merge changes):
-        - docs(weibo): distinguish video request failures from Live Photo playback issues (#24296) (b396fa7a8)
-        - chore: bump to typescript 7.1 (#24294) (c4f248069)
-        - fix(route/twitter): read the latest posts as a guest with UserOriginalsTimeline (#24293) (f876ddc96)
+        Upstream changes since b396fa7 (26 commits; up to 80 recent non-merge changes):
+        - fix(route/nikkei): percent-encode the asia headlines query (250a20670)
+        - fix(route/famitsu): skip promoted entries without a publish date (23bc67bbe)
+        - fix(route/cpu): read jwc notices from the new list markup (8b21bb6c6)
+        - fix(route/sfacg): send the reading cookie to chapter pages and allow novels without a cover (cd2be175f)
+        - chore(deps): bump markdown-it-footnote from 4.0.0 to 4.1.0 (#24303) (d9149e1c4)
+        - fix(route): use consistent User-Agent for ahm CT2-WAAP challenge (#24314) (14778d4c4)
+        - feat(route): add Baoji QT museum route (#24313) (a232beaa0)
+        - docs: remove RapidProxy sponsor from README (5e7f1cf67)
+        - docs: add EveryInfra sponsor to README (00e01051d)
+        - fix(route/kuaishou): report captcha challenges on empty profiles (#24295) (c98743120)
+        - feat(route/agenceurope): add Europe Daily Bulletin route (0470a9850)
+        - chore(deps): bump sanitize-html from 2.18.2 to 2.19.0 (#24309) (8a252de0b)
+        - chore(deps-dev): bump the cloudflare group with 4 updates (#24297) (da52c55c5)
+        - chore(nix): update dependencies hash to sha256-sPXh7qnygZtsoT4aPOEN+Z9J5EeXSwHQmR12psKcF/M= (2094df94c)
+        - chore(deps): bump the nix group with 2 updates (#24310) (3827bce55)
+        - chore(deps): bump @sentry/node from 11.27.0 to 11.28.0 (#24306) (dc8288583)
+        - chore(deps): bump the opentelemetry group with 5 updates (#24299) (f4a549a7e)
+        - chore(deps): bump fanfou-sdk from 6.0.0 to 7.0.0 (#24302) (0e69415fe)
+        - chore(deps): bump rate-limiter-flexible from 11.7.1 to 11.8.0 (#24305) (6365ae041)
+        - chore(deps-dev): bump rolldown from 1.5.0 to 1.5.1 (#24308) (0ae8a2386)
+        - chore(deps-dev): bump discord-api-types from 0.38.63 to 0.38.64 (#24307) (2addeaefd)
+        - chore(deps-dev): bump knip from 6.56.0 to 6.56.2 (#24304) (b60dd05c4)
+        - chore(deps): bump patchright from 1.66.0 to 1.66.1 (#24301) (5c790d874)
+        - chore(deps): bump tldts from 7.6.8 to 7.6.9 (#24300) (2b8adcfa5)
+        - chore(deps): bump the hono group with 2 updates (#24298) (49e23f4e3)
+        - style: auto format (509eb65a2)
 
-        https://github.com/DIYgod/RSSHub/compare/c87f8c44dbb73ca84f2af72295b35b95fc32ebe9...b396fa7a85df1afbd933d9bd3698885b55edecc1
-packaged_at: 2026-12-21T06:32:26.152046109Z
+        https://github.com/DIYgod/RSSHub/compare/b396fa7a85df1afbd933d9bd3698885b55edecc1...250a206705fa9ee545f91100d562bc7c1c0b570f
+packaged_at: 2026-12-22T07:11:21.049835555Z
 reviews:
     - id: 22676
       source:
@@ -439,7 +462,7 @@ reviews:
       fingerprint: sha256:ccf28e345b04d34109f63f70d46d834b3dddc50b3bc292b8dcfaf9d76c703f03
       application_version: 2026.12.8900
       lpk_sha256: 5ebdd2b91ef4f9850dd8513391633a38419888e42bf37de40823a3134685aa34
-      status: waiting
+      status: approved
       created_at: 2026-12-21T06:32:52.966Z
       submitted_at: 2026-12-21T06:32:53.11606317Z
-      checked_at: 2026-12-21T06:32:53.11606371Z
+      checked_at: 2026-12-22T07:06:50.113650199Z
