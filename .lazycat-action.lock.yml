@@ -1,54 +1,47 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8907
-    ref: refs/tags/v2026.12.22-8907.g250a206
-    revision: 250a206705fa9ee545f91100d562bc7c1c0b570f
-    tag: v2026.12.22-8907.g250a206
-fingerprint: sha256:80b8b792f1f8792770c9e0ac2c05fd4472056f2bbb7569af0a275b45629f51fa
-status: submitted
+    version: 2026.12.8919
+    ref: refs/tags/v2026.12.23-8919.g61c7c54
+    revision: 61c7c54809a001ea581320529d9df98f0aff2b44
+    tag: v2026.12.23-8919.g61c7c54
+fingerprint: sha256:f767b275696e3440a96f8353d55780159b3a02e9c0f2769a9b2808e385ecdce1
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-250a206705fa9ee545f91100d562bc7c1c0b570f@sha256:5ddef824a787f12179165e137643f05a1d43fb86cfd12e87fbc0cef8f9711d6a
-      source_digest: sha256:5ddef824a787f12179165e137643f05a1d43fb86cfd12e87fbc0cef8f9711d6a
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:2f7f04d731425650
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-61c7c54809a001ea581320529d9df98f0aff2b44@sha256:aac62be62395da93227c98bd803e20e97098c25030408b74b2477472bb578602
+      source_digest: sha256:aac62be62395da93227c98bd803e20e97098c25030408b74b2477472bb578602
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:c6c9c2af0f5746c8
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8907
-    lpk_sha256: dfd385393895ea8997abd14efba174cc0105b010bdf042cdac7226080f85b65c
+    version: 2026.12.8919
+    lpk_sha256: 740c4eddd585d34db0822e7887d60782a8a9400d5e4bdcc42924b2fc50cd95c3
     changelog: |-
-        RSSHub update: v2026.12.22-8907.g250a206
+        RSSHub update: v2026.12.23-8919.g61c7c54
 
-        Upstream changes since b396fa7 (26 commits; up to 80 recent non-merge changes):
-        - fix(route/nikkei): percent-encode the asia headlines query (250a20670)
-        - fix(route/famitsu): skip promoted entries without a publish date (23bc67bbe)
-        - fix(route/cpu): read jwc notices from the new list markup (8b21bb6c6)
-        - fix(route/sfacg): send the reading cookie to chapter pages and allow novels without a cover (cd2be175f)
-        - chore(deps): bump markdown-it-footnote from 4.0.0 to 4.1.0 (#24303) (d9149e1c4)
-        - fix(route): use consistent User-Agent for ahm CT2-WAAP challenge (#24314) (14778d4c4)
-        - feat(route): add Baoji QT museum route (#24313) (a232beaa0)
-        - docs: remove RapidProxy sponsor from README (5e7f1cf67)
-        - docs: add EveryInfra sponsor to README (00e01051d)
-        - fix(route/kuaishou): report captcha challenges on empty profiles (#24295) (c98743120)
-        - feat(route/agenceurope): add Europe Daily Bulletin route (0470a9850)
-        - chore(deps): bump sanitize-html from 2.18.2 to 2.19.0 (#24309) (8a252de0b)
-        - chore(deps-dev): bump the cloudflare group with 4 updates (#24297) (da52c55c5)
-        - chore(nix): update dependencies hash to sha256-sPXh7qnygZtsoT4aPOEN+Z9J5EeXSwHQmR12psKcF/M= (2094df94c)
-        - chore(deps): bump the nix group with 2 updates (#24310) (3827bce55)
-        - chore(deps): bump @sentry/node from 11.27.0 to 11.28.0 (#24306) (dc8288583)
-        - chore(deps): bump the opentelemetry group with 5 updates (#24299) (f4a549a7e)
-        - chore(deps): bump fanfou-sdk from 6.0.0 to 7.0.0 (#24302) (0e69415fe)
-        - chore(deps): bump rate-limiter-flexible from 11.7.1 to 11.8.0 (#24305) (6365ae041)
-        - chore(deps-dev): bump rolldown from 1.5.0 to 1.5.1 (#24308) (0ae8a2386)
-        - chore(deps-dev): bump discord-api-types from 0.38.63 to 0.38.64 (#24307) (2addeaefd)
-        - chore(deps-dev): bump knip from 6.56.0 to 6.56.2 (#24304) (b60dd05c4)
-        - chore(deps): bump patchright from 1.66.0 to 1.66.1 (#24301) (5c790d874)
-        - chore(deps): bump tldts from 7.6.8 to 7.6.9 (#24300) (2b8adcfa5)
-        - chore(deps): bump the hono group with 2 updates (#24298) (49e23f4e3)
-        - style: auto format (509eb65a2)
+        Upstream changes since 250a206 (19 commits; up to 80 recent non-merge changes):
+        - fix(route/douban): read group topic content from the mobile API (#24327) (61c7c5480)
+        - fix(route/qidian): request book pages with a mobile user agent (10e13d176)
+        - fix(route/matters): move to matters.icu (5d62bfcbb)
+        - fix(route/gamer): slow down gnn article requests (d9a275adf)
+        - fix(route): add extra return with museumName (#24326) (62c40a9ae)
+        - fix(route/fanxinzhui): migrate to v1 JSON API (#24315) (436a93c55)
+        - fix(route/efe): use WordPress.com public API to avoid rate limits (#24325) (fc1cf1c44)
+        - fix(route/dxy): keep posts limited to verified doctors (d96947fc6)
+        - fix(route/showstart): handle numeric city and style ids (2c5fde0d5)
+        - fix(route/rfa): read page data that contains line separators (765ad6225)
+        - fix(route/cnbeta): fetch articles one at a time (8dd41a90e)
+        - fix(route/nikkei): request the asia headlines with the RSSHub user agent (ef59a2c50)
+        - chore(deps): bump markdown-it from 15.1.0 to 15.1.1 (#24323) (2c634b240)
+        - chore(deps-dev): bump tsdown from 0.23.10 to 0.23.11 (#24324) (162b498d3)
+        - chore(deps): bump imapflow from 2.15.0 to 2.15.1 (#24322) (79b4df055)
+        - chore(deps): bump lru-cache from 11.6.0 to 11.6.3 (#24321) (f0979e065)
+        - chore(deps-dev): bump the msw group with 2 updates (#24320) (b8ece9a81)
+        - chore(deps): bump @scalar/hono-api-reference (#24319) (19a7cf2e5)
+        - feat(route/caixin): allow obtaining content for entries in weekly (#24317) (59d4bb74e)
 
-        https://github.com/DIYgod/RSSHub/compare/b396fa7a85df1afbd933d9bd3698885b55edecc1...250a206705fa9ee545f91100d562bc7c1c0b570f
-packaged_at: 2026-12-22T07:11:21.049835555Z
+        https://github.com/DIYgod/RSSHub/compare/250a206705fa9ee545f91100d562bc7c1c0b570f...61c7c54809a001ea581320529d9df98f0aff2b44
+packaged_at: 2026-12-23T06:41:07.346130318Z
 reviews:
     - id: 22676
       source:
@@ -476,7 +469,7 @@ reviews:
       fingerprint: sha256:80b8b792f1f8792770c9e0ac2c05fd4472056f2bbb7569af0a275b45629f51fa
       application_version: 2026.12.8907
       lpk_sha256: dfd385393895ea8997abd14efba174cc0105b010bdf042cdac7226080f85b65c
-      status: waiting
+      status: approved
       created_at: 2026-12-22T07:11:44.028Z
       submitted_at: 2026-12-22T07:11:44.195782666Z
-      checked_at: 2026-12-22T07:11:44.195783106Z
+      checked_at: 2026-12-23T06:39:00.171039447Z
