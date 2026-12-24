@@ -1,47 +1,58 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8926
-    ref: refs/tags/v2026.12.23-8926.gcfe6773
-    revision: cfe6773865daa364800ecc77b320d14a56bc4d63
-    tag: v2026.12.23-8926.gcfe6773
-fingerprint: sha256:7d7d5415750eb0c2d457125f2f723c5458287df455bb5add5e79d7e73faf47af
-status: submitted
+    version: 2026.12.8930
+    ref: refs/tags/v2026.12.24-8930.gf8f5971
+    revision: f8f5971ad21024d9dc26c5d2e7db86327ac8f285
+    tag: v2026.12.24-8930.gf8f5971
+fingerprint: sha256:b72179a069e725184d730884aa6aac5871e6e60f16415f4be9714dc269e76c6e
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-cfe6773865daa364800ecc77b320d14a56bc4d63@sha256:89a87ed627fb12423aa2e20d22f0c4f572c100dc8b4cebbc1a9ae5e88fc68455
-      source_digest: sha256:89a87ed627fb12423aa2e20d22f0c4f572c100dc8b4cebbc1a9ae5e88fc68455
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:903a83a35b95d005
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-f8f5971ad21024d9dc26c5d2e7db86327ac8f285@sha256:1f2e11744901616cd351466d9c2824280ae296404f8b6e502ecca23ddc966ef7
+      source_digest: sha256:1f2e11744901616cd351466d9c2824280ae296404f8b6e502ecca23ddc966ef7
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:472204eff9ae882c
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8926
-    lpk_sha256: 8c5a17f0acc40123fface146f85e61fcf199f853954a5ed46a6748dfdd5829b7
+    version: 2026.12.8930
+    lpk_sha256: 707a2057a71fe5e973176d356ba7aa77cd5ae2118343162cf74c8af7ac91892c
     changelog: |-
-        RSSHub update: v2026.12.23-8926.gcfe6773
+        RSSHub update: v2026.12.24-8930.gf8f5971
 
-        Upstream changes since 61c7c54 (19 commits; up to 80 recent non-merge changes):
-        - feat(route): add OpenAgentForum public routes (#24333) (cfe677386)
-        - fix(route/oschina): read events from the new list api (6a51bd81a)
-        - fix(route/shiep): show the PDF files embedded in notices (50e54ddb4)
-        - fix(route/shiep): keep only dated articles and stop waiting for campus-only pages (a7d9556c6)
-        - fix(route): show the PDF files and videos embedded in university notices (fe5dbff06)
-        - fix(route/archdaily): show lazy gallery images (7f0971757)
-        - fix(route/mikiki): show lazy images (4f8aa7f2f)
-        - fix(route/gettr): title posts without text (91ed8a42e)
-        - fix(route/mydrivers): read the link of gallery posts (73a8b7890)
-        - fix(route/keylol): show images that have no src (f39c21dfa)
-        - fix(route/i-cable): read the featured image that anonymous requests can see (afd3d428d)
-        - fix(route/smzdm): read the full articles in the haowen feeds and show lazy images (3b658b1e0)
-        - chore(deps-dev): bump knip from 6.56.2 to 6.57.0 (#24331) (91d6fa664)
-        - chore(deps): bump softprops/action-gh-release from 3.0.6 to 3.1.0 (#24329) (b212223b6)
-        - fix(route/douban): read the works of film people from the mobile API (b4185c2df)
-        - fix(route/douban): add the pictures of picture topics to group items (d00a3ff50)
-        - chore(deps): bump tldts from 7.6.9 to 7.6.10 (#24330) (2febd7fa8)
-        - chore(deps): bump MatteoGabriele/agentscan-action from 2.8.0 to 2.8.1 (#24328) (08c97c3bc)
-        - fix(route/dcinside): request boards with a mobile user agent (0d24df4cb)
+        Upstream changes since cfe6773 (30 commits; up to 80 recent non-merge changes):
+        - fix(route/mplus): read the date, author and summary from the magazine list (f8f5971ad)
+        - fix(route/showstart): leave out the missing city of a venue (567037a38)
+        - fix(route/agri): parse the dates of the video lists (ec2640e04)
+        - fix(route/nmc): parse issue times without an hour (6d3eaef01)
+        - fix(route/pornhub): include the videos a pornstar uploaded (3a5abce9e)
+        - fix(route/mplus): remove the repeated carousel slides (e4d52f2e1)
+        - fix(route/surfshark): support the older article layout (b588ce036)
+        - fix(route/szse): keep the list title of rules that are PDF files (66a9e1a74)
+        - fix(route/investor): keep the list title of entries on other sites (8b1cddd6b)
+        - fix(route/neea): leave the sidebar list out of the exam news (959bd0c98)
+        - fix(route/espn): restore the article text and support cricket recaps (ca3ea85f4)
+        - fix(route/indienova): parse list dates with a time and keep removed games (f9f68e028)
+        - fix(route/nuist): follow the new address of the meeting notices (4a8aaa8be)
+        - fix(route/hrbeu): follow the new uae list and article markup (65daed19b)
+        - fix(route/hunau): support links to the news site and to other sites (98882e374)
+        - fix(route/neu): read titles and dates from the new list markup and support WeChat articles (e645ad293)
+        - fix(route/chinania): keep the list entry when its page is gone or on another site (80e847a7c)
+        - fix(route/expats): take only news links from the list (ab8c91e34)
+        - fix(route/wainao): keep interactive specials that have no article (d4c8cd641)
+        - fix(route/joneslanglasalle): read the search key from the page (1df572a71)
+        - fix(route/voronoiapp): update the categories to the ones on the site (e271e5ecb)
+        - fix(route/oschina): correct the name of news category 7 (544d92a86)
+        - fix(route/ttv): match the news list whatever its tag (a3a5f13f1)
+        - fix(route/mihoyo): move the overseas news to the new API host (4d50d0480)
+        - fix(route/cosplaytele): use the 24-hour range the popular API now expects (cf1ec10b2)
+        - fix(route/infoq): accept presentation topics with an underscore (f570aaace)
+        - fix(route/p-articles): accept sections with an underscore (b83679916)
+        - fix(route/gov/sh): read the policy columns of the DRC (55337436a)
+        - fix(route/meishichina): read recipes from the new list markup (fc33baf01)
+        - fix(route/21caijing): follow the rebuilt channel menu (f80ff7cc8)
 
-        https://github.com/DIYgod/RSSHub/compare/61c7c54809a001ea581320529d9df98f0aff2b44...cfe6773865daa364800ecc77b320d14a56bc4d63
-packaged_at: 2026-12-23T19:24:53.013569722Z
+        https://github.com/DIYgod/RSSHub/compare/cfe6773865daa364800ecc77b320d14a56bc4d63...f8f5971ad21024d9dc26c5d2e7db86327ac8f285
+packaged_at: 2026-12-24T06:52:31.737941773Z
 reviews:
     - id: 22676
       source:
@@ -497,7 +508,7 @@ reviews:
       fingerprint: sha256:7d7d5415750eb0c2d457125f2f723c5458287df455bb5add5e79d7e73faf47af
       application_version: 2026.12.8926
       lpk_sha256: 8c5a17f0acc40123fface146f85e61fcf199f853954a5ed46a6748dfdd5829b7
-      status: waiting
+      status: approved
       created_at: 2026-12-23T19:25:11.841Z
       submitted_at: 2026-12-23T19:25:11.978769Z
-      checked_at: 2026-12-23T19:25:11.978769702Z
+      checked_at: 2026-12-24T06:50:20.722915751Z
