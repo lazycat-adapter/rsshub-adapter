@@ -1,58 +1,97 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8930
-    ref: refs/tags/v2026.12.24-8930.gf8f5971
-    revision: f8f5971ad21024d9dc26c5d2e7db86327ac8f285
-    tag: v2026.12.24-8930.gf8f5971
-fingerprint: sha256:b72179a069e725184d730884aa6aac5871e6e60f16415f4be9714dc269e76c6e
-status: submitted
+    version: 2026.12.8960
+    ref: refs/tags/v2026.12.24-8960.g15cb08e
+    revision: 15cb08ed8a6f4b893a041facd96a79f19b903a68
+    tag: v2026.12.24-8960.g15cb08e
+fingerprint: sha256:a6e7d9466a76840710164f992b319da66f90e6d1ae5ac0126d31f78bf8258ecd
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-f8f5971ad21024d9dc26c5d2e7db86327ac8f285@sha256:1f2e11744901616cd351466d9c2824280ae296404f8b6e502ecca23ddc966ef7
-      source_digest: sha256:1f2e11744901616cd351466d9c2824280ae296404f8b6e502ecca23ddc966ef7
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:472204eff9ae882c
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-15cb08ed8a6f4b893a041facd96a79f19b903a68@sha256:cb96b80fcfca42a0bf1a9a60999299f3e0615029488c9eb2b241207ae7c9b707
+      source_digest: sha256:cb96b80fcfca42a0bf1a9a60999299f3e0615029488c9eb2b241207ae7c9b707
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:225ee1f653e31ed0
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8930
-    lpk_sha256: 707a2057a71fe5e973176d356ba7aa77cd5ae2118343162cf74c8af7ac91892c
+    version: 2026.12.8960
+    lpk_sha256: fa89fd5f2ea763e92a157b39783106e74da5ec6c9f14e60c6478dc98a0d651c0
     changelog: |-
-        RSSHub update: v2026.12.24-8930.gf8f5971
+        RSSHub update: v2026.12.24-8960.g15cb08e
 
-        Upstream changes since cfe6773 (30 commits; up to 80 recent non-merge changes):
-        - fix(route/mplus): read the date, author and summary from the magazine list (f8f5971ad)
-        - fix(route/showstart): leave out the missing city of a venue (567037a38)
-        - fix(route/agri): parse the dates of the video lists (ec2640e04)
-        - fix(route/nmc): parse issue times without an hour (6d3eaef01)
-        - fix(route/pornhub): include the videos a pornstar uploaded (3a5abce9e)
-        - fix(route/mplus): remove the repeated carousel slides (e4d52f2e1)
-        - fix(route/surfshark): support the older article layout (b588ce036)
-        - fix(route/szse): keep the list title of rules that are PDF files (66a9e1a74)
-        - fix(route/investor): keep the list title of entries on other sites (8b1cddd6b)
-        - fix(route/neea): leave the sidebar list out of the exam news (959bd0c98)
-        - fix(route/espn): restore the article text and support cricket recaps (ca3ea85f4)
-        - fix(route/indienova): parse list dates with a time and keep removed games (f9f68e028)
-        - fix(route/nuist): follow the new address of the meeting notices (4a8aaa8be)
-        - fix(route/hrbeu): follow the new uae list and article markup (65daed19b)
-        - fix(route/hunau): support links to the news site and to other sites (98882e374)
-        - fix(route/neu): read titles and dates from the new list markup and support WeChat articles (e645ad293)
-        - fix(route/chinania): keep the list entry when its page is gone or on another site (80e847a7c)
-        - fix(route/expats): take only news links from the list (ab8c91e34)
-        - fix(route/wainao): keep interactive specials that have no article (d4c8cd641)
-        - fix(route/joneslanglasalle): read the search key from the page (1df572a71)
-        - fix(route/voronoiapp): update the categories to the ones on the site (e271e5ecb)
-        - fix(route/oschina): correct the name of news category 7 (544d92a86)
-        - fix(route/ttv): match the news list whatever its tag (a3a5f13f1)
-        - fix(route/mihoyo): move the overseas news to the new API host (4d50d0480)
-        - fix(route/cosplaytele): use the 24-hour range the popular API now expects (cf1ec10b2)
-        - fix(route/infoq): accept presentation topics with an underscore (f570aaace)
-        - fix(route/p-articles): accept sections with an underscore (b83679916)
-        - fix(route/gov/sh): read the policy columns of the DRC (55337436a)
-        - fix(route/meishichina): read recipes from the new list markup (fc33baf01)
-        - fix(route/21caijing): follow the rebuilt channel menu (f80ff7cc8)
+        Upstream changes since f8f5971 (69 commits; up to 80 recent non-merge changes):
+        - fix(route/xmut): correct the default columns and links to other sites (15cb08ed8)
+        - fix(route/xaut): follow the renamed jwc news column (4a03ada95)
+        - fix(route/usts): match every article body id (cc785707d)
+        - fix(route/sicau): follow the moved graduate school and admission columns (1927be1bb)
+        - fix(route/dlpu): keep expired wlfw articles without text (a813029f6)
+        - fix(route/investor): follow forwarding columns and read search-filled lists (16af557ee)
+        - fix(route/30secondsofcode): drop the algorithm category, now under js (bfe6554eb)
+        - fix(route/css-tricks): find home page sections by their headings (f1b924fa7)
+        - fix(route/scut): request jwc over https (1eef05383)
+        - fix(route/hit): keep footer links out of hitgs columns (399b806e4)
+        - fix(route/yomiuri): read the current category page layout (6073df721)
+        - fix(route/pku): read the text of older eecs notices (056fcc742)
+        - fix(route/oschina): support blog posts, questions and withdrawn news in columns (8e857dc1a)
+        - fix(route/okx): update the earn section id (044be40e7)
+        - fix(route/jseea): keep the list when an article is gone and read WeChat articles (64b16aab5)
+        - fix(route/hupu): skip links that only open in the app (2644f6c8d)
+        - fix(route/gisreportsonline): allow articles without keywords (2461e0cdf)
+        - fix(route/dlnews): render dividers and tables (5cd435b90)
+        - fix(route/dlmu): read the rebuilt news and graduate admission pages (3f18e5b19)
+        - style: add linebreaks (#24341) (cebd62bf8)
+        - fix(route/nuist): follow the rebuilt sese and yjs sites (5ae649615)
+        - fix(route/neu): read dates and sources from the current article header (ad638b90e)
+        - fix(route/lsnu): find the notice rows without their old ids (f88bf12be)
+        - fix(route/lit): keep the list title for notices behind the login page (189363221)
+        - fix(route/hust): document the current undergraduate category of aia (c727d467f)
+        - fix(route/cug): follow the moved columns of the engineering faculty (ff8c43fc8)
+        - fix(route/buaa): read the columns that use the text list (a6735e59a)
+        - fix(route/nwafu): follow the rebuilt department pages (558a5c62e)
+        - fix(route/hotukdeals): read the lists from the thread data of the page (59e52d7d2)
+        - fix(route/eventbrite): allow events without a ticket price or an image (dd5ea615b)
+        - fix(route/cngold): read the list of the picture news column (13efa75f5)
+        - fix(route/ccagm): update the moved columns and keep the date of signed articles (774be6409)
+        - fix(route/xmind): correct the links of the mind maps (e69872d94)
+        - fix(route/szse): follow the new address of the project pages (c27355709)
+        - fix(utils): follow how markdown-it 15.2 ends a quote (8a65329ae)
+        - chore(deps): bump markdown-it from 15.1.1 to 15.2.0 (#24339) (2d2776f72)
+        - fix(route/cbnweek): correct the article links (599aeb28c)
+        - chore(nix): update dependencies hash to sha256-bTJFesBVsDUfY+FfXnKIvkKx45D0We+L5jwyg8B/zRM= (58c7dcc04)
+        - chore(deps): bump devenv from `e3f2634` to `16e9fae` in the nix group (#24340) (92187b059)
+        - chore(deps): bump rate-limiter-flexible from 11.8.0 to 11.9.0 (#24337) (edffb5ecc)
+        - fix(route/zcool): follow the new list interfaces and article format (993d7060e)
+        - fix(route/jin10): link each flash to its own page (a391a7cf8)
+        - fix(route/focustaiwan): support lists without a canonical url (c8477d7eb)
+        - fix(route/whu): keep the graduate school feed when a notice needs a campus login (0c08359a8)
+        - fix(route/who): follow the new address of the translated speeches (553613e72)
+        - fix(route/uestc): read the redesigned graduate school site (675001306)
+        - docs(route): correct outdated values in six route tables (2e8e66e4f)
+        - fix(route/ceph): parse the second date format of the blog list (2528763a2)
+        - fix(route/chinatimes): drop the tracking query and date the headlines (514e9c2a3)
+        - fix(route/mydrivers): read the weekly and monthly ranks (c081126d8)
+        - fix(route/lfsyd): keep the feed when an embedded player has no bvid (d20c01b7e)
+        - fix(route/ifeng): read videos from the new video page (f30f5abd2)
+        - fix(route/163): support kanke articles in renjian (2ec14f3df)
+        - fix(route/thepaper): name channels that sit under another channel (62b92a9cf)
+        - fix(route/thecover): default to a channel that still exists (6ad7150b9)
+        - fix(route/cntv): support columns that name the programme in square brackets (54c85043e)
+        - fix(route/douban): link the shows in the tv collections (7b4a8459f)
+        - fix(route/qq): link the books in the weread lists (73fc8e3f7)
+        - chore(deps-dev): bump @j178/prek from 0.6.1 to 0.6.2 (#24338) (5251507a5)
+        - chore(deps-dev): bump msw from 3.0.12 to 3.0.13 in the msw group (#24335) (7f51f2f6f)
+        - chore(deps): bump lru-cache from 11.6.3 to 11.6.4 (#24336) (a69d77ee8)
+        - chore(deps): bump the hono group with 2 updates (#24334) (2e614f5c6)
+        - fix(route/tongji): read the redesigned site of the management school (ba9905ab7)
+        - fix(route/aljazeera): read the redesigned Arabic site (07dea481f)
+        - fix(route/afr): support Instagram posts in articles (b46eb5438)
+        - fix(route/aljazeera): leave out links to the interactive site (638ddd5c0)
+        - fix(route/ximalaya): read the album details from the track list (d936c4e47)
+        - fix(route/cnbeta): leave out articles whose page is not up yet (3658f9d7e)
+        - fix(route/sehuatang): keep the feed when a thread needs reading permission (d2881e0f1)
 
-        https://github.com/DIYgod/RSSHub/compare/cfe6773865daa364800ecc77b320d14a56bc4d63...f8f5971ad21024d9dc26c5d2e7db86327ac8f285
-packaged_at: 2026-12-24T06:52:31.737941773Z
+        https://github.com/DIYgod/RSSHub/compare/f8f5971ad21024d9dc26c5d2e7db86327ac8f285...15cb08ed8a6f4b893a041facd96a79f19b903a68
+packaged_at: 2026-12-24T19:20:18.913444254Z
 reviews:
     - id: 22676
       source:
@@ -522,7 +561,7 @@ reviews:
       fingerprint: sha256:b72179a069e725184d730884aa6aac5871e6e60f16415f4be9714dc269e76c6e
       application_version: 2026.12.8930
       lpk_sha256: 707a2057a71fe5e973176d356ba7aa77cd5ae2118343162cf74c8af7ac91892c
-      status: waiting
+      status: approved
       created_at: 2026-12-24T06:52:52.629Z
       submitted_at: 2026-12-24T06:52:52.760526509Z
-      checked_at: 2026-12-24T06:52:52.760527225Z
+      checked_at: 2026-12-24T19:18:19.424214101Z
