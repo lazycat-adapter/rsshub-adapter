@@ -1,97 +1,77 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.8960
-    ref: refs/tags/v2026.12.24-8960.g15cb08e
-    revision: 15cb08ed8a6f4b893a041facd96a79f19b903a68
-    tag: v2026.12.24-8960.g15cb08e
-fingerprint: sha256:a6e7d9466a76840710164f992b319da66f90e6d1ae5ac0126d31f78bf8258ecd
-status: submitted
+    version: 2026.12.9007
+    ref: refs/tags/v2026.12.25-9007.g4accdb3
+    revision: 4accdb37d5802a64caa5d04abb42c3cfa0c93cb8
+    tag: v2026.12.25-9007.g4accdb3
+fingerprint: sha256:1a9d78715b547e8ad62f5591d162a384cc93b87020438df45628b6c6aedf59dc
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-15cb08ed8a6f4b893a041facd96a79f19b903a68@sha256:cb96b80fcfca42a0bf1a9a60999299f3e0615029488c9eb2b241207ae7c9b707
-      source_digest: sha256:cb96b80fcfca42a0bf1a9a60999299f3e0615029488c9eb2b241207ae7c9b707
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:225ee1f653e31ed0
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-4accdb37d5802a64caa5d04abb42c3cfa0c93cb8@sha256:884042a209242ea41000c2743b6c63a763200230dd64e062d1ee7504cec9a634
+      source_digest: sha256:884042a209242ea41000c2743b6c63a763200230dd64e062d1ee7504cec9a634
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:7e4c63da8372c00b
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.8960
-    lpk_sha256: fa89fd5f2ea763e92a157b39783106e74da5ec6c9f14e60c6478dc98a0d651c0
+    version: 2026.12.9007
+    lpk_sha256: 81761530a2316742b25d5a6d27d8f04ff53545a3cb68afb6e2321ef2ac43a5f2
     changelog: |-
-        RSSHub update: v2026.12.24-8960.g15cb08e
+        RSSHub update: v2026.12.25-9007.g4accdb3
 
-        Upstream changes since f8f5971 (69 commits; up to 80 recent non-merge changes):
-        - fix(route/xmut): correct the default columns and links to other sites (15cb08ed8)
-        - fix(route/xaut): follow the renamed jwc news column (4a03ada95)
-        - fix(route/usts): match every article body id (cc785707d)
-        - fix(route/sicau): follow the moved graduate school and admission columns (1927be1bb)
-        - fix(route/dlpu): keep expired wlfw articles without text (a813029f6)
-        - fix(route/investor): follow forwarding columns and read search-filled lists (16af557ee)
-        - fix(route/30secondsofcode): drop the algorithm category, now under js (bfe6554eb)
-        - fix(route/css-tricks): find home page sections by their headings (f1b924fa7)
-        - fix(route/scut): request jwc over https (1eef05383)
-        - fix(route/hit): keep footer links out of hitgs columns (399b806e4)
-        - fix(route/yomiuri): read the current category page layout (6073df721)
-        - fix(route/pku): read the text of older eecs notices (056fcc742)
-        - fix(route/oschina): support blog posts, questions and withdrawn news in columns (8e857dc1a)
-        - fix(route/okx): update the earn section id (044be40e7)
-        - fix(route/jseea): keep the list when an article is gone and read WeChat articles (64b16aab5)
-        - fix(route/hupu): skip links that only open in the app (2644f6c8d)
-        - fix(route/gisreportsonline): allow articles without keywords (2461e0cdf)
-        - fix(route/dlnews): render dividers and tables (5cd435b90)
-        - fix(route/dlmu): read the rebuilt news and graduate admission pages (3f18e5b19)
-        - style: add linebreaks (#24341) (cebd62bf8)
-        - fix(route/nuist): follow the rebuilt sese and yjs sites (5ae649615)
-        - fix(route/neu): read dates and sources from the current article header (ad638b90e)
-        - fix(route/lsnu): find the notice rows without their old ids (f88bf12be)
-        - fix(route/lit): keep the list title for notices behind the login page (189363221)
-        - fix(route/hust): document the current undergraduate category of aia (c727d467f)
-        - fix(route/cug): follow the moved columns of the engineering faculty (ff8c43fc8)
-        - fix(route/buaa): read the columns that use the text list (a6735e59a)
-        - fix(route/nwafu): follow the rebuilt department pages (558a5c62e)
-        - fix(route/hotukdeals): read the lists from the thread data of the page (59e52d7d2)
-        - fix(route/eventbrite): allow events without a ticket price or an image (dd5ea615b)
-        - fix(route/cngold): read the list of the picture news column (13efa75f5)
-        - fix(route/ccagm): update the moved columns and keep the date of signed articles (774be6409)
-        - fix(route/xmind): correct the links of the mind maps (e69872d94)
-        - fix(route/szse): follow the new address of the project pages (c27355709)
-        - fix(utils): follow how markdown-it 15.2 ends a quote (8a65329ae)
-        - chore(deps): bump markdown-it from 15.1.1 to 15.2.0 (#24339) (2d2776f72)
-        - fix(route/cbnweek): correct the article links (599aeb28c)
-        - chore(nix): update dependencies hash to sha256-bTJFesBVsDUfY+FfXnKIvkKx45D0We+L5jwyg8B/zRM= (58c7dcc04)
-        - chore(deps): bump devenv from `e3f2634` to `16e9fae` in the nix group (#24340) (92187b059)
-        - chore(deps): bump rate-limiter-flexible from 11.8.0 to 11.9.0 (#24337) (edffb5ecc)
-        - fix(route/zcool): follow the new list interfaces and article format (993d7060e)
-        - fix(route/jin10): link each flash to its own page (a391a7cf8)
-        - fix(route/focustaiwan): support lists without a canonical url (c8477d7eb)
-        - fix(route/whu): keep the graduate school feed when a notice needs a campus login (0c08359a8)
-        - fix(route/who): follow the new address of the translated speeches (553613e72)
-        - fix(route/uestc): read the redesigned graduate school site (675001306)
-        - docs(route): correct outdated values in six route tables (2e8e66e4f)
-        - fix(route/ceph): parse the second date format of the blog list (2528763a2)
-        - fix(route/chinatimes): drop the tracking query and date the headlines (514e9c2a3)
-        - fix(route/mydrivers): read the weekly and monthly ranks (c081126d8)
-        - fix(route/lfsyd): keep the feed when an embedded player has no bvid (d20c01b7e)
-        - fix(route/ifeng): read videos from the new video page (f30f5abd2)
-        - fix(route/163): support kanke articles in renjian (2ec14f3df)
-        - fix(route/thepaper): name channels that sit under another channel (62b92a9cf)
-        - fix(route/thecover): default to a channel that still exists (6ad7150b9)
-        - fix(route/cntv): support columns that name the programme in square brackets (54c85043e)
-        - fix(route/douban): link the shows in the tv collections (7b4a8459f)
-        - fix(route/qq): link the books in the weread lists (73fc8e3f7)
-        - chore(deps-dev): bump @j178/prek from 0.6.1 to 0.6.2 (#24338) (5251507a5)
-        - chore(deps-dev): bump msw from 3.0.12 to 3.0.13 in the msw group (#24335) (7f51f2f6f)
-        - chore(deps): bump lru-cache from 11.6.3 to 11.6.4 (#24336) (a69d77ee8)
-        - chore(deps): bump the hono group with 2 updates (#24334) (2e614f5c6)
-        - fix(route/tongji): read the redesigned site of the management school (ba9905ab7)
-        - fix(route/aljazeera): read the redesigned Arabic site (07dea481f)
-        - fix(route/afr): support Instagram posts in articles (b46eb5438)
-        - fix(route/aljazeera): leave out links to the interactive site (638ddd5c0)
-        - fix(route/ximalaya): read the album details from the track list (d936c4e47)
-        - fix(route/cnbeta): leave out articles whose page is not up yet (3658f9d7e)
-        - fix(route/sehuatang): keep the feed when a thread needs reading permission (d2881e0f1)
+        Upstream changes since 15cb08e (49 commits; up to 80 recent non-merge changes):
+        - feat(route/nmefc): add climate monitoring route (4accdb37d)
+        - fix(route/baidu): pin the TLS curve for the stock index API (7110945b5)
+        - feat(route/twitter): render full X Articles content in feeds (#24343) (a694fc649)
+        - fix(route/steam): give search items a stable id and read month-first dates (43feaea39)
+        - fix(route/apple): read day-first dates of service programs (9ac4fcbd8)
+        - fix(route/iheima): read list times as Beijing time (eca5290b4)
+        - fix(route/hupu): try the longest thread time format first (1e4162067)
+        - fix(route/visionias): give each daily summary its own item id (421a06ad0)
+        - fix(route/52hrtt): take the publish time from the article page (1915685bf)
+        - fix(route/91porn): use the video key as the item id (fa831f00e)
+        - fix(route/nycu): request the cs announcements in Chinese (0a8bb53d8)
+        - fix(route/grand-challenge): read challenges from the new card markup (228cdcf95)
+        - fix(route/netflix): read research articles from the new page data (cff17be7f)
+        - fix(route/myfans): request posts in their original language (ec9638aee)
+        - fix(route/tisi): read the latest list and articles from the new markup (f810b8330)
+        - fix(route/ikea): request cn products in Chinese and print the yuan sign (8d60534a3)
+        - fix(route/ikea): read new cn products from the host that still answers (3e653bbfc)
+        - fix(route/csust): keep the feed when a listed notice was removed (00a0e9d07)
+        - fix(route/bit): keep the jwc feed when a listed notice was removed (cb621907f)
+        - fix(route/uestc): keep the gr feed when a listed notice was removed (0cceaba5a)
+        - fix(route/gov/gd): read the date from the page metadata (9d14d19ea)
+        - fix(route/zzuli): leave the view count out of the date (c9a18394a)
+        - fix(route/bing): parse English dates in search results (310ee8069)
+        - fix(route/bt0): parse the plain dates of movie resources (b8e1bfcf8)
+        - fix(route/dlsite): support discount end dates with a year (bc8a12b5d)
+        - fix(route/koyso): read the date from the time element (b6c97b03e)
+        - fix(route/jimmyspa): support publication dates without a day (5ab666e5d)
+        - fix(route/steam): accept both day and month orders in curator dates (e4223c724)
+        - fix(route/dn): read the date from the time element (30ea9e2e2)
+        - fix(route/guancha): parse the dates of user posts (ec1762eb4)
+        - fix(route/0818tuan): read the date without the text around it (d17378137)
+        - fix(route/iehou): read the author next to the date (a645b2e41)
+        - fix(route/ithome): read the author on tag pages (45767c1c4)
+        - fix(route/jinse): read the author from the renamed field (627e1cc8d)
+        - fix(route/hupu): match the hashed class of the post author (b8ddc3d89)
+        - fix(route/huanqiu): fall back to the source name for the author (85f745f19)
+        - fix(route/geekpark): use the nickname when the real name is empty (80f0ff374)
+        - fix(route/rfi): skip topic cards and support live blogs (725c73d0a)
+        - fix(route/abc): follow the latest list on section pages and read the author (eb0e1dd8a)
+        - fix(route/bbc): keep interactive pages in the Chinese feeds (3b73d33f9)
+        - fix(route/gamersky): parse the list as plain JSON (4da4c978a)
+        - fix(route/36kr): read the author on article pages (265754973)
+        - fix(route/aljazeera): read the author from the page metadata (b9f460b74)
+        - fix(route/hackernews): read user names from the profile links (c695d2c00)
+        - Update VOUCHED list (63ba76d08)
+        - fix(route/apple): keep the hero video and panels with text in research articles (bfcc4a6a2)
+        - fix(route/amazon): ignore author boxes without a name heading (fe285b269)
+        - fix(route/fanxinzhui): skip download addresses that are not a URL (116ca7765)
+        - refactor: housekeeping (#24342) (2fb945922)
 
-        https://github.com/DIYgod/RSSHub/compare/f8f5971ad21024d9dc26c5d2e7db86327ac8f285...15cb08ed8a6f4b893a041facd96a79f19b903a68
-packaged_at: 2026-12-24T19:20:18.913444254Z
+        https://github.com/DIYgod/RSSHub/compare/15cb08ed8a6f4b893a041facd96a79f19b903a68...4accdb37d5802a64caa5d04abb42c3cfa0c93cb8
+packaged_at: 2026-12-25T07:09:17.133492959Z
 reviews:
     - id: 22676
       source:
@@ -575,7 +555,7 @@ reviews:
       fingerprint: sha256:a6e7d9466a76840710164f992b319da66f90e6d1ae5ac0126d31f78bf8258ecd
       application_version: 2026.12.8960
       lpk_sha256: fa89fd5f2ea763e92a157b39783106e74da5ec6c9f14e60c6478dc98a0d651c0
-      status: waiting
+      status: approved
       created_at: 2026-12-24T19:20:42.106Z
       submitted_at: 2026-12-24T19:20:42.252015516Z
-      checked_at: 2026-12-24T19:20:42.252016195Z
+      checked_at: 2026-12-25T07:07:11.833594676Z
