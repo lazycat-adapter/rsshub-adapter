@@ -1,77 +1,51 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9007
-    ref: refs/tags/v2026.12.25-9007.g4accdb3
-    revision: 4accdb37d5802a64caa5d04abb42c3cfa0c93cb8
-    tag: v2026.12.25-9007.g4accdb3
-fingerprint: sha256:1a9d78715b547e8ad62f5591d162a384cc93b87020438df45628b6c6aedf59dc
-status: submitted
+    version: 2026.12.9024
+    ref: refs/tags/v2026.12.25-9024.g8a827c6
+    revision: 8a827c677642229c4e55e056fe7c3f12ce90ad29
+    tag: v2026.12.25-9024.g8a827c6
+fingerprint: sha256:adab22c50480b165347fc972f77184694c974190538ae2f940eaac9c82e4e80a
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-4accdb37d5802a64caa5d04abb42c3cfa0c93cb8@sha256:884042a209242ea41000c2743b6c63a763200230dd64e062d1ee7504cec9a634
-      source_digest: sha256:884042a209242ea41000c2743b6c63a763200230dd64e062d1ee7504cec9a634
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:7e4c63da8372c00b
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-8a827c677642229c4e55e056fe7c3f12ce90ad29@sha256:9c3682d481140e6c956ae7664ea13f2c9df5b0f9c82c60702fca604c994f4daa
+      source_digest: sha256:9c3682d481140e6c956ae7664ea13f2c9df5b0f9c82c60702fca604c994f4daa
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:972d8e9417f7df3d
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9007
-    lpk_sha256: 81761530a2316742b25d5a6d27d8f04ff53545a3cb68afb6e2321ef2ac43a5f2
+    version: 2026.12.9024
+    lpk_sha256: c2a24b467ad6ca558d3a9b55eb4f8ce37ba3ed01aad5d932939547df69c9c48e
     changelog: |-
-        RSSHub update: v2026.12.25-9007.g4accdb3
+        RSSHub update: v2026.12.25-9024.g8a827c6
 
-        Upstream changes since 15cb08e (49 commits; up to 80 recent non-merge changes):
-        - feat(route/nmefc): add climate monitoring route (4accdb37d)
-        - fix(route/baidu): pin the TLS curve for the stock index API (7110945b5)
-        - feat(route/twitter): render full X Articles content in feeds (#24343) (a694fc649)
-        - fix(route/steam): give search items a stable id and read month-first dates (43feaea39)
-        - fix(route/apple): read day-first dates of service programs (9ac4fcbd8)
-        - fix(route/iheima): read list times as Beijing time (eca5290b4)
-        - fix(route/hupu): try the longest thread time format first (1e4162067)
-        - fix(route/visionias): give each daily summary its own item id (421a06ad0)
-        - fix(route/52hrtt): take the publish time from the article page (1915685bf)
-        - fix(route/91porn): use the video key as the item id (fa831f00e)
-        - fix(route/nycu): request the cs announcements in Chinese (0a8bb53d8)
-        - fix(route/grand-challenge): read challenges from the new card markup (228cdcf95)
-        - fix(route/netflix): read research articles from the new page data (cff17be7f)
-        - fix(route/myfans): request posts in their original language (ec9638aee)
-        - fix(route/tisi): read the latest list and articles from the new markup (f810b8330)
-        - fix(route/ikea): request cn products in Chinese and print the yuan sign (8d60534a3)
-        - fix(route/ikea): read new cn products from the host that still answers (3e653bbfc)
-        - fix(route/csust): keep the feed when a listed notice was removed (00a0e9d07)
-        - fix(route/bit): keep the jwc feed when a listed notice was removed (cb621907f)
-        - fix(route/uestc): keep the gr feed when a listed notice was removed (0cceaba5a)
-        - fix(route/gov/gd): read the date from the page metadata (9d14d19ea)
-        - fix(route/zzuli): leave the view count out of the date (c9a18394a)
-        - fix(route/bing): parse English dates in search results (310ee8069)
-        - fix(route/bt0): parse the plain dates of movie resources (b8e1bfcf8)
-        - fix(route/dlsite): support discount end dates with a year (bc8a12b5d)
-        - fix(route/koyso): read the date from the time element (b6c97b03e)
-        - fix(route/jimmyspa): support publication dates without a day (5ab666e5d)
-        - fix(route/steam): accept both day and month orders in curator dates (e4223c724)
-        - fix(route/dn): read the date from the time element (30ea9e2e2)
-        - fix(route/guancha): parse the dates of user posts (ec1762eb4)
-        - fix(route/0818tuan): read the date without the text around it (d17378137)
-        - fix(route/iehou): read the author next to the date (a645b2e41)
-        - fix(route/ithome): read the author on tag pages (45767c1c4)
-        - fix(route/jinse): read the author from the renamed field (627e1cc8d)
-        - fix(route/hupu): match the hashed class of the post author (b8ddc3d89)
-        - fix(route/huanqiu): fall back to the source name for the author (85f745f19)
-        - fix(route/geekpark): use the nickname when the real name is empty (80f0ff374)
-        - fix(route/rfi): skip topic cards and support live blogs (725c73d0a)
-        - fix(route/abc): follow the latest list on section pages and read the author (eb0e1dd8a)
-        - fix(route/bbc): keep interactive pages in the Chinese feeds (3b73d33f9)
-        - fix(route/gamersky): parse the list as plain JSON (4da4c978a)
-        - fix(route/36kr): read the author on article pages (265754973)
-        - fix(route/aljazeera): read the author from the page metadata (b9f460b74)
-        - fix(route/hackernews): read user names from the profile links (c695d2c00)
-        - Update VOUCHED list (63ba76d08)
-        - fix(route/apple): keep the hero video and panels with text in research articles (bfcc4a6a2)
-        - fix(route/amazon): ignore author boxes without a name heading (fe285b269)
-        - fix(route/fanxinzhui): skip download addresses that are not a URL (116ca7765)
-        - refactor: housekeeping (#24342) (2fb945922)
+        Upstream changes since 4accdb3 (23 commits; up to 80 recent non-merge changes):
+        - feat(request): make the number of requests per second configurable (8a827c677)
+        - chore(deps): bump @sentry/node from 11.28.0 to 11.29.0 (#24353) (a0cbedd5c)
+        - fix(route/embassy): read notice bodies under their other wrapper classes (5e0e3cf0e)
+        - fix(route/linkresearcher): fall back to the article content when the bilingual lists are empty (61ff21b8d)
+        - chore(nix): update dependencies hash to sha256-EJgfUXhBOsqWwqVcame1ARUJVdq5ylx4jUqb56ai0/Q= (21ba6b7df)
+        - chore(deps): bump devenv from `16e9fae` to `bed5c42` in the nix group (#24355) (a4a45744a)
+        - chore(deps): bump re2js from 2.11.0 to 2.12.0 (#24354) (0918b31b3)
+        - fix(route/ecust): resolve yjs notice links against the host (bd0da8b6c)
+        - fix(route/zju): resolve grs notice links against the host (a1ae8e77d)
+        - fix(route/dn): read the site name from the new logo markup (e9ff58cda)
+        - fix(route/jinse): drop the stray path segments the API puts into item links (5ea6d436d)
+        - fix(route/mdpi): strip markup from article titles (46e80f574)
+        - fix(route/eastmoney): keep image markup out of guba post titles (0f6f4b2f6)
+        - fix(route/bilibili): strip highlight tags from live search titles (4a3171404)
+        - fix(route/inspirehep): use the preferred title of a record and strip its markup (012d85738)
+        - fix(route/pkmer): handle posts without a summary (dd9c3061f)
+        - fix(route/newyorker): read all blocks of a category page and strip title markup (12cb67c6b)
+        - fix(route/ynnu): read news from the redesigned list and article pages (b5a15c77f)
+        - fix(route/gov/nppa): read the article title from the page metadata (21d07a235)
+        - fix(route/yicai): use the plain headline for brief titles (d7c61d1a2)
+        - fix(route/wired): strip markup from tag feed titles (80b5950fe)
+        - chore(deps): bump lru-cache from 11.6.4 to 11.6.6 (#24351) (1ceeb7b3e)
+        - chore(deps): bump postal-mime from 4.2.1 to 4.2.2 (#24352) (1ee4b6de9)
 
-        https://github.com/DIYgod/RSSHub/compare/15cb08ed8a6f4b893a041facd96a79f19b903a68...4accdb37d5802a64caa5d04abb42c3cfa0c93cb8
-packaged_at: 2026-12-25T07:09:17.133492959Z
+        https://github.com/DIYgod/RSSHub/compare/4accdb37d5802a64caa5d04abb42c3cfa0c93cb8...8a827c677642229c4e55e056fe7c3f12ce90ad29
+packaged_at: 2026-12-25T19:08:09.080169237Z
 reviews:
     - id: 22676
       source:
@@ -569,7 +543,7 @@ reviews:
       fingerprint: sha256:1a9d78715b547e8ad62f5591d162a384cc93b87020438df45628b6c6aedf59dc
       application_version: 2026.12.9007
       lpk_sha256: 81761530a2316742b25d5a6d27d8f04ff53545a3cb68afb6e2321ef2ac43a5f2
-      status: waiting
+      status: approved
       created_at: 2026-12-25T07:09:40.49Z
       submitted_at: 2026-12-25T07:09:40.634427302Z
-      checked_at: 2026-12-25T07:09:40.634427815Z
+      checked_at: 2026-12-25T19:06:24.571547876Z
