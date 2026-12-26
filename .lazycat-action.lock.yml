@@ -1,29 +1,29 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9025
-    ref: refs/tags/v2026.12.26-9025.g8384bad
-    revision: 8384bad06ed502b0cb46f59f926d173eb25c7255
-    tag: v2026.12.26-9025.g8384bad
-fingerprint: sha256:f144ec9432be5a52acc2a31cfba3718a545e6ce1d2b670f455c1e87833a03bff
-status: submitted
+    version: 2026.12.9026
+    ref: refs/tags/v2026.12.26-9026.g2b7d0f2
+    revision: 2b7d0f22a1f79c6f33794ac1cfe8bf84b5b9c2cf
+    tag: v2026.12.26-9026.g2b7d0f2
+fingerprint: sha256:511afc38b717371eac790af330c29237c41be88300c59dc86155484a4b3e0704
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-8384bad06ed502b0cb46f59f926d173eb25c7255@sha256:cf3875c0c21475508062004f9c904e67c6a1af7cfad7564df6ee97af20a0de90
-      source_digest: sha256:cf3875c0c21475508062004f9c904e67c6a1af7cfad7564df6ee97af20a0de90
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:2cb94815c88ea057
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-2b7d0f22a1f79c6f33794ac1cfe8bf84b5b9c2cf@sha256:40b8e4d69bec4ec17f9cd05e0503ac24b8dee0c2cc40fed41fa28d6b843fee18
+      source_digest: sha256:40b8e4d69bec4ec17f9cd05e0503ac24b8dee0c2cc40fed41fa28d6b843fee18
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:e9ed0950f6f15483
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9025
-    lpk_sha256: d0e8a4b5a16bd9fb4bb069a17d170b09e921c304727820cbb9fd1077685be661
+    version: 2026.12.9026
+    lpk_sha256: f6a9064d1a4d3538ba9de533119b704e21ed26867be49d4a11978b918f1b9188
     changelog: |-
-        RSSHub update: v2026.12.26-9025.g8384bad
+        RSSHub update: v2026.12.26-9026.g2b7d0f2
 
-        Upstream changes since 8a827c6 (1 commits; up to 80 recent non-merge changes):
-        - fix(route/linkresearcher): sign the API requests so the news and careers feeds load again (8384bad06)
+        Upstream changes since 8384bad (1 commits; up to 80 recent non-merge changes):
+        - feat(route/beating): add article route (#24356) (2b7d0f22a)
 
-        https://github.com/DIYgod/RSSHub/compare/8a827c677642229c4e55e056fe7c3f12ce90ad29...8384bad06ed502b0cb46f59f926d173eb25c7255
-packaged_at: 2026-12-26T06:49:46.79558176Z
+        https://github.com/DIYgod/RSSHub/compare/8384bad06ed502b0cb46f59f926d173eb25c7255...2b7d0f22a1f79c6f33794ac1cfe8bf84b5b9c2cf
+packaged_at: 2026-12-26T17:54:59.449641043Z
 reviews:
     - id: 22676
       source:
