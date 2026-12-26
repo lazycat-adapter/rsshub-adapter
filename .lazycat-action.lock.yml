@@ -1,51 +1,29 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9024
-    ref: refs/tags/v2026.12.25-9024.g8a827c6
-    revision: 8a827c677642229c4e55e056fe7c3f12ce90ad29
-    tag: v2026.12.25-9024.g8a827c6
-fingerprint: sha256:adab22c50480b165347fc972f77184694c974190538ae2f940eaac9c82e4e80a
-status: submitted
+    version: 2026.12.9025
+    ref: refs/tags/v2026.12.26-9025.g8384bad
+    revision: 8384bad06ed502b0cb46f59f926d173eb25c7255
+    tag: v2026.12.26-9025.g8384bad
+fingerprint: sha256:f144ec9432be5a52acc2a31cfba3718a545e6ce1d2b670f455c1e87833a03bff
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-8a827c677642229c4e55e056fe7c3f12ce90ad29@sha256:9c3682d481140e6c956ae7664ea13f2c9df5b0f9c82c60702fca604c994f4daa
-      source_digest: sha256:9c3682d481140e6c956ae7664ea13f2c9df5b0f9c82c60702fca604c994f4daa
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:972d8e9417f7df3d
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-8384bad06ed502b0cb46f59f926d173eb25c7255@sha256:cf3875c0c21475508062004f9c904e67c6a1af7cfad7564df6ee97af20a0de90
+      source_digest: sha256:cf3875c0c21475508062004f9c904e67c6a1af7cfad7564df6ee97af20a0de90
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:2cb94815c88ea057
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9024
-    lpk_sha256: c2a24b467ad6ca558d3a9b55eb4f8ce37ba3ed01aad5d932939547df69c9c48e
+    version: 2026.12.9025
+    lpk_sha256: d0e8a4b5a16bd9fb4bb069a17d170b09e921c304727820cbb9fd1077685be661
     changelog: |-
-        RSSHub update: v2026.12.25-9024.g8a827c6
+        RSSHub update: v2026.12.26-9025.g8384bad
 
-        Upstream changes since 4accdb3 (23 commits; up to 80 recent non-merge changes):
-        - feat(request): make the number of requests per second configurable (8a827c677)
-        - chore(deps): bump @sentry/node from 11.28.0 to 11.29.0 (#24353) (a0cbedd5c)
-        - fix(route/embassy): read notice bodies under their other wrapper classes (5e0e3cf0e)
-        - fix(route/linkresearcher): fall back to the article content when the bilingual lists are empty (61ff21b8d)
-        - chore(nix): update dependencies hash to sha256-EJgfUXhBOsqWwqVcame1ARUJVdq5ylx4jUqb56ai0/Q= (21ba6b7df)
-        - chore(deps): bump devenv from `16e9fae` to `bed5c42` in the nix group (#24355) (a4a45744a)
-        - chore(deps): bump re2js from 2.11.0 to 2.12.0 (#24354) (0918b31b3)
-        - fix(route/ecust): resolve yjs notice links against the host (bd0da8b6c)
-        - fix(route/zju): resolve grs notice links against the host (a1ae8e77d)
-        - fix(route/dn): read the site name from the new logo markup (e9ff58cda)
-        - fix(route/jinse): drop the stray path segments the API puts into item links (5ea6d436d)
-        - fix(route/mdpi): strip markup from article titles (46e80f574)
-        - fix(route/eastmoney): keep image markup out of guba post titles (0f6f4b2f6)
-        - fix(route/bilibili): strip highlight tags from live search titles (4a3171404)
-        - fix(route/inspirehep): use the preferred title of a record and strip its markup (012d85738)
-        - fix(route/pkmer): handle posts without a summary (dd9c3061f)
-        - fix(route/newyorker): read all blocks of a category page and strip title markup (12cb67c6b)
-        - fix(route/ynnu): read news from the redesigned list and article pages (b5a15c77f)
-        - fix(route/gov/nppa): read the article title from the page metadata (21d07a235)
-        - fix(route/yicai): use the plain headline for brief titles (d7c61d1a2)
-        - fix(route/wired): strip markup from tag feed titles (80b5950fe)
-        - chore(deps): bump lru-cache from 11.6.4 to 11.6.6 (#24351) (1ceeb7b3e)
-        - chore(deps): bump postal-mime from 4.2.1 to 4.2.2 (#24352) (1ee4b6de9)
+        Upstream changes since 8a827c6 (1 commits; up to 80 recent non-merge changes):
+        - fix(route/linkresearcher): sign the API requests so the news and careers feeds load again (8384bad06)
 
-        https://github.com/DIYgod/RSSHub/compare/4accdb37d5802a64caa5d04abb42c3cfa0c93cb8...8a827c677642229c4e55e056fe7c3f12ce90ad29
-packaged_at: 2026-12-25T19:08:09.080169237Z
+        https://github.com/DIYgod/RSSHub/compare/8a827c677642229c4e55e056fe7c3f12ce90ad29...8384bad06ed502b0cb46f59f926d173eb25c7255
+packaged_at: 2026-12-26T06:49:46.79558176Z
 reviews:
     - id: 22676
       source:
@@ -557,7 +535,7 @@ reviews:
       fingerprint: sha256:adab22c50480b165347fc972f77184694c974190538ae2f940eaac9c82e4e80a
       application_version: 2026.12.9024
       lpk_sha256: c2a24b467ad6ca558d3a9b55eb4f8ce37ba3ed01aad5d932939547df69c9c48e
-      status: waiting
+      status: approved
       created_at: 2026-12-25T19:08:25.88Z
       submitted_at: 2026-12-25T19:08:26.005768904Z
-      checked_at: 2026-12-25T19:08:26.005769315Z
+      checked_at: 2026-12-26T06:47:25.148266127Z

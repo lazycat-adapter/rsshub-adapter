@@ -15,8 +15,8 @@ application:
     - /=http://rsshub:1200
 services:
   rsshub:
-    # upstream: ghcr.io/diygod/rsshub:chromium-bundled-8a827c677642229c4e55e056fe7c3f12ce90ad29@sha256:9c3682d481140e6c956ae7664ea13f2c9df5b0f9c82c60702fca604c994f4daa
-    image: registry.lazycat.cloud/peter/diygod/rsshub:972d8e9417f7df3d
+    # upstream: ghcr.io/diygod/rsshub:chromium-bundled-8384bad06ed502b0cb46f59f926d173eb25c7255@sha256:cf3875c0c21475508062004f9c904e67c6a1af7cfad7564df6ee97af20a0de90
+    image: registry.lazycat.cloud/peter/diygod/rsshub:2cb94815c88ea057
     environment:
       - NODE_ENV=production
       - TZ=Asia/Shanghai
