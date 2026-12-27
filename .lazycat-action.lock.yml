@@ -1,29 +1,32 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9026
-    ref: refs/tags/v2026.12.26-9026.g2b7d0f2
-    revision: 2b7d0f22a1f79c6f33794ac1cfe8bf84b5b9c2cf
-    tag: v2026.12.26-9026.g2b7d0f2
-fingerprint: sha256:511afc38b717371eac790af330c29237c41be88300c59dc86155484a4b3e0704
-status: submitted
+    version: 2026.12.9029
+    ref: refs/tags/v2026.12.27-9029.g80c0ec0
+    revision: 80c0ec0bd333076cce9d1b208c54d3443dddd646
+    tag: v2026.12.27-9029.g80c0ec0
+fingerprint: sha256:7fff65a60de8351bf68140f9889ae8f4b4f278aba82a7305da66754b6cc2a0b1
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-2b7d0f22a1f79c6f33794ac1cfe8bf84b5b9c2cf@sha256:40b8e4d69bec4ec17f9cd05e0503ac24b8dee0c2cc40fed41fa28d6b843fee18
-      source_digest: sha256:40b8e4d69bec4ec17f9cd05e0503ac24b8dee0c2cc40fed41fa28d6b843fee18
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:e9ed0950f6f15483
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-80c0ec0bd333076cce9d1b208c54d3443dddd646@sha256:da34568a010da36b976ab6329d16c99eaa41028e7dd693769fd669fb23f72d53
+      source_digest: sha256:da34568a010da36b976ab6329d16c99eaa41028e7dd693769fd669fb23f72d53
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:4622282d9ee184d8
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9026
-    lpk_sha256: f6a9064d1a4d3538ba9de533119b704e21ed26867be49d4a11978b918f1b9188
+    version: 2026.12.9029
+    lpk_sha256: 735a894dabffd555ac67d52b818d30c45248003891c8874df59928a4dd374491
     changelog: |-
-        RSSHub update: v2026.12.26-9026.g2b7d0f2
+        RSSHub update: v2026.12.27-9029.g80c0ec0
 
-        Upstream changes since 8384bad (1 commits; up to 80 recent non-merge changes):
-        - feat(route/beating): add article route (#24356) (2b7d0f22a)
+        Upstream changes since 2b7d0f2 (4 commits; up to 80 recent non-merge changes):
+        - feat(route/moj): add isa news route (#24362) (80c0ec0bd)
+        - feat(route/wmolc): add Global Seasonal Climate Update feed (#24361) (7ca33e3f5)
+        - style: auto format (84a7775e6)
+        - feat(route/e-gov): add public-comment route (#24359) (7e1cfbf35)
 
-        https://github.com/DIYgod/RSSHub/compare/8384bad06ed502b0cb46f59f926d173eb25c7255...2b7d0f22a1f79c6f33794ac1cfe8bf84b5b9c2cf
-packaged_at: 2026-12-26T17:54:59.449641043Z
+        https://github.com/DIYgod/RSSHub/compare/2b7d0f22a1f79c6f33794ac1cfe8bf84b5b9c2cf...80c0ec0bd333076cce9d1b208c54d3443dddd646
+packaged_at: 2026-12-27T18:18:54.066132441Z
 reviews:
     - id: 22676
       source:
@@ -564,7 +567,7 @@ reviews:
       fingerprint: sha256:511afc38b717371eac790af330c29237c41be88300c59dc86155484a4b3e0704
       application_version: 2026.12.9026
       lpk_sha256: f6a9064d1a4d3538ba9de533119b704e21ed26867be49d4a11978b918f1b9188
-      status: waiting
+      status: approved
       created_at: 2026-12-26T17:55:18.619Z
       submitted_at: 2026-12-26T17:55:18.782516584Z
-      checked_at: 2026-12-26T17:55:18.782517141Z
+      checked_at: 2026-12-27T18:17:05.408912353Z
