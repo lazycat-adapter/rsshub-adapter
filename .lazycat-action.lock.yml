@@ -1,33 +1,57 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9031
-    ref: refs/tags/v2026.12.28-9031.g2bd7083
-    revision: 2bd7083270a3b55b3316a035a5d7147a3d07bddd
-    tag: v2026.12.28-9031.g2bd7083
-fingerprint: sha256:8b8330cf6816789f2c7d65d437762a780089ed788382f327e8f7143f77660290
-status: submitted
+    version: 2026.12.9040
+    ref: refs/tags/v2026.12.29-9040.ga965ca0
+    revision: a965ca054f39bee46397afca11ae9f1e0c35136b
+    tag: v2026.12.29-9040.ga965ca0
+fingerprint: sha256:49455a22c2813638cf779faaf5dd90218e195482924a6e13031eabac97941a87
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-2bd7083270a3b55b3316a035a5d7147a3d07bddd@sha256:c6110ced0baca0065c8d08b1618032727dbb182bb6acaed901e9c6cda9859684
-      source_digest: sha256:c6110ced0baca0065c8d08b1618032727dbb182bb6acaed901e9c6cda9859684
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:7213f44410a7e295
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-a965ca054f39bee46397afca11ae9f1e0c35136b@sha256:5e614ee57e7d2fc5cd57c65e15a77993b78a87afcc863d27cf6cacdec6c13abd
+      source_digest: sha256:5e614ee57e7d2fc5cd57c65e15a77993b78a87afcc863d27cf6cacdec6c13abd
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:9e01c48608fc8418
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9031
-    lpk_sha256: 787511722ba97c05f521f9472d74f3f676e945825d95893ceae6347f42569a0e
+    version: 2026.12.9040
+    lpk_sha256: 45f5c09239c03587a0f87b4e7f8ae858091c55bf5b0581ceb70d904f914144f7
     changelog: |-
-        RSSHub update: v2026.12.28-9031.g2bd7083
+        RSSHub update: v2026.12.29-9040.ga965ca0
 
-        Upstream changes since 80c0ec0 (5 commits; up to 80 recent non-merge changes):
-        - fix(route/xiaohongshu): stop waiting for a page after 15 seconds (2bd708327)
-        - fix: bundle undici so that proxies and address checks work on Bun (d573e79ca)
-        - fix(route/xiaohongshu): read the current pages without a bypass service (f870d3229)
-        - fix(utils/playwright): name the running Chrome version in the default user agent (36bb64a6f)
-        - feat(utils/evaluate-script): read Set and Map literals (d3da14e8f)
+        Upstream changes since 2bd7083 (29 commits; up to 80 recent non-merge changes):
+        - perf(route/bilibili): do not open the browser for a refused video list (a965ca054)
+        - perf(route/bilibili): remember for an hour that the video list or the web feed was refused (cce33bf08)
+        - feat(route/bilibili): read user dynamics from the desktop feed when the web feed refuses (33b004a0b)
+        - fix(route/bilibili): ask the upload search again after a 412 (c26614fc4)
+        - fix(route/simonsfoundation): support the redesigned news pages (#24380) (13ddd0876)
+        - fix(route/podwise): read episodes from the redesigned listing pages (#24382) (0021df0f1)
+        - fix(route/thebrain): follow the blog to its new page (#24379) (cf89eda9c)
+        - fix(route/google): skip Arts & Culture cards that are not stories (#24381) (8f80ef047)
+        - fix(route/europapress): support the new homepage layout (#24385) (834b0b3c1)
+        - fix(route/yahoo): avoid the consent page for hk and tw news (#24383) (f8ab82756)
+        - fix(route/bandcamp): follow the renamed fields of the discover API (#24384) (fa89a16df)
+        - chore(deps): bump the oxc group across 1 directory with 6 updates (#24350) (d596c703b)
+        - chore(deps-dev): bump the cloudflare group across 1 directory with 5 updates (#24367) (ee69b6de3)
+        - fix(utils/time): read the minutes of h:mm am/pm after a relative keyword (#24378) (b70848ccb)
+        - chore(deps): bump the hono group with 3 updates (#24364) (f1006ee74)
+        - chore(deps-dev): bump knip from 6.57.0 to 6.58.0 (#24371) (5c9cdde0d)
+        - chore(nix): update dependencies hash to sha256-QroTF0Y4hOFMx+yQ6mUNM24D29bUgoKcRwY/hnn7odM= (03b9a2382)
+        - chore(deps): bump devenv from `bed5c42` to `2653c61` in the nix group (#24377) (dbc655e6b)
+        - chore(deps): bump re2js from 2.12.0 to 2.13.0 (#24374) (769f28fa3)
+        - chore(deps-dev): bump rolldown from 1.5.1 to 1.6.0 (#24369) (76752123c)
+        - chore(deps): bump postal-mime from 4.2.2 to 4.3.0 (#24368) (3aafaf649)
+        - chore(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 (#24363) (3ea736bf0)
+        - chore(deps): bump markdown-it from 15.2.0 to 15.2.1 (#24375) (053796387)
+        - chore(deps-dev): bump discord-api-types from 0.38.64 to 0.38.65 (#24373) (dbcd52987)
+        - chore(deps-dev): bump @stylistic/eslint-plugin from 6.1.0 to 6.1.1 (#24372) (f0ad65a74)
+        - chore(deps-dev): bump tsdown from 0.23.11 to 0.23.12 (#24376) (fe4751923)
+        - chore(deps): bump softprops/action-gh-release from 3.1.0 to 3.1.1 (#24365) (addc1f2e9)
+        - chore(deps): bump imapflow from 2.15.1 to 2.15.2 (#24370) (8dafcb5fb)
+        - chore(deps): bump teleproto from 1.237.0 to 1.237.1 (#24366) (8adc1d1f7)
 
-        https://github.com/DIYgod/RSSHub/compare/80c0ec0bd333076cce9d1b208c54d3443dddd646...2bd7083270a3b55b3316a035a5d7147a3d07bddd
-packaged_at: 2026-12-28T07:33:23.52725289Z
+        https://github.com/DIYgod/RSSHub/compare/2bd7083270a3b55b3316a035a5d7147a3d07bddd...a965ca054f39bee46397afca11ae9f1e0c35136b
+packaged_at: 2026-12-29T07:47:17.878705352Z
 reviews:
     - id: 22676
       source:
@@ -596,7 +620,7 @@ reviews:
       fingerprint: sha256:8b8330cf6816789f2c7d65d437762a780089ed788382f327e8f7143f77660290
       application_version: 2026.12.9031
       lpk_sha256: 787511722ba97c05f521f9472d74f3f676e945825d95893ceae6347f42569a0e
-      status: waiting
+      status: approved
       created_at: 2026-12-28T07:33:41.931Z
       submitted_at: 2026-12-28T07:33:42.076158605Z
-      checked_at: 2026-12-28T07:33:42.076159039Z
+      checked_at: 2026-12-29T07:45:19.569555611Z
