@@ -1,57 +1,40 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9040
-    ref: refs/tags/v2026.12.29-9040.ga965ca0
-    revision: a965ca054f39bee46397afca11ae9f1e0c35136b
-    tag: v2026.12.29-9040.ga965ca0
-fingerprint: sha256:49455a22c2813638cf779faaf5dd90218e195482924a6e13031eabac97941a87
-status: submitted
+    version: 2026.12.9046
+    ref: refs/tags/v2026.12.30-9046.g4ac2070
+    revision: 4ac20708ab74e21032cd17d4fe07cf50ec71aa89
+    tag: v2026.12.30-9046.g4ac2070
+fingerprint: sha256:f3d882b64a2429cb74443c636d06f997eee8f6e645edc781edb33a624e288ffc
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-a965ca054f39bee46397afca11ae9f1e0c35136b@sha256:5e614ee57e7d2fc5cd57c65e15a77993b78a87afcc863d27cf6cacdec6c13abd
-      source_digest: sha256:5e614ee57e7d2fc5cd57c65e15a77993b78a87afcc863d27cf6cacdec6c13abd
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:9e01c48608fc8418
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-4ac20708ab74e21032cd17d4fe07cf50ec71aa89@sha256:f5ad5806eb1adcb9158c571250b05f11860027620daf7f4abd25414a7683faa9
+      source_digest: sha256:f5ad5806eb1adcb9158c571250b05f11860027620daf7f4abd25414a7683faa9
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:d9b39e2eff90438e
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9040
-    lpk_sha256: 45f5c09239c03587a0f87b4e7f8ae858091c55bf5b0581ceb70d904f914144f7
+    version: 2026.12.9046
+    lpk_sha256: 3d082371b3224add28d26ea1f1e09ce43cc2e5075519d8c2e445853da199efac
     changelog: |-
-        RSSHub update: v2026.12.29-9040.ga965ca0
+        RSSHub update: v2026.12.30-9046.g4ac2070
 
-        Upstream changes since 2bd7083 (29 commits; up to 80 recent non-merge changes):
-        - perf(route/bilibili): do not open the browser for a refused video list (a965ca054)
-        - perf(route/bilibili): remember for an hour that the video list or the web feed was refused (cce33bf08)
-        - feat(route/bilibili): read user dynamics from the desktop feed when the web feed refuses (33b004a0b)
-        - fix(route/bilibili): ask the upload search again after a 412 (c26614fc4)
-        - fix(route/simonsfoundation): support the redesigned news pages (#24380) (13ddd0876)
-        - fix(route/podwise): read episodes from the redesigned listing pages (#24382) (0021df0f1)
-        - fix(route/thebrain): follow the blog to its new page (#24379) (cf89eda9c)
-        - fix(route/google): skip Arts & Culture cards that are not stories (#24381) (8f80ef047)
-        - fix(route/europapress): support the new homepage layout (#24385) (834b0b3c1)
-        - fix(route/yahoo): avoid the consent page for hk and tw news (#24383) (f8ab82756)
-        - fix(route/bandcamp): follow the renamed fields of the discover API (#24384) (fa89a16df)
-        - chore(deps): bump the oxc group across 1 directory with 6 updates (#24350) (d596c703b)
-        - chore(deps-dev): bump the cloudflare group across 1 directory with 5 updates (#24367) (ee69b6de3)
-        - fix(utils/time): read the minutes of h:mm am/pm after a relative keyword (#24378) (b70848ccb)
-        - chore(deps): bump the hono group with 3 updates (#24364) (f1006ee74)
-        - chore(deps-dev): bump knip from 6.57.0 to 6.58.0 (#24371) (5c9cdde0d)
-        - chore(nix): update dependencies hash to sha256-QroTF0Y4hOFMx+yQ6mUNM24D29bUgoKcRwY/hnn7odM= (03b9a2382)
-        - chore(deps): bump devenv from `bed5c42` to `2653c61` in the nix group (#24377) (dbc655e6b)
-        - chore(deps): bump re2js from 2.12.0 to 2.13.0 (#24374) (769f28fa3)
-        - chore(deps-dev): bump rolldown from 1.5.1 to 1.6.0 (#24369) (76752123c)
-        - chore(deps): bump postal-mime from 4.2.2 to 4.3.0 (#24368) (3aafaf649)
-        - chore(deps): bump codecov/codecov-action from 7.1.1 to 7.2.0 (#24363) (3ea736bf0)
-        - chore(deps): bump markdown-it from 15.2.0 to 15.2.1 (#24375) (053796387)
-        - chore(deps-dev): bump discord-api-types from 0.38.64 to 0.38.65 (#24373) (dbcd52987)
-        - chore(deps-dev): bump @stylistic/eslint-plugin from 6.1.0 to 6.1.1 (#24372) (f0ad65a74)
-        - chore(deps-dev): bump tsdown from 0.23.11 to 0.23.12 (#24376) (fe4751923)
-        - chore(deps): bump softprops/action-gh-release from 3.1.0 to 3.1.1 (#24365) (addc1f2e9)
-        - chore(deps): bump imapflow from 2.15.1 to 2.15.2 (#24370) (8dafcb5fb)
-        - chore(deps): bump teleproto from 1.237.0 to 1.237.1 (#24366) (8adc1d1f7)
+        Upstream changes since a965ca0 (12 commits; up to 80 recent non-merge changes):
+        - feat(route): add Supreme People’s Procuratorate of China feeds (#24397) (4ac20708a)
+        - fix(route/costco): handle empty promotion and exhibition lists (#24400) (4948bf727)
+        - feat(route): add costco (#24396) (df3a2bace)
+        - fix(route/yahoo): read article text from the new page layout (#24394) (10afd37fa)
+        - feat(route): add Supreme People’s Court of China feeds (#24393) (fbf8a8b7d)
+        - feat(route): expand Xiamen University School of Economics feeds (#24392) (ec3174f1e)
+        - chore(nix): update dependencies hash to sha256-aexvKlSJiJA+MSjgjkEYp1nqsWAxvsDT3wJhEXYaKmA= (3303ed283)
+        - chore(deps): bump the nix group with 2 updates (#24391) (aa80002eb)
+        - chore(deps): bump re2js from 2.13.0 to 2.13.1 (#24390) (e300f6aa8)
+        - chore(deps): bump lru-cache from 11.6.6 to 11.6.8 (#24389) (fb9bb0a54)
+        - chore(deps): bump notion-to-md from 3.1.10 to 3.1.12 (#24388) (cf84a15a3)
+        - chore(deps): bump hono from 5.0.5 to 5.0.6 in the hono group (#24387) (2e72732d1)
 
-        https://github.com/DIYgod/RSSHub/compare/2bd7083270a3b55b3316a035a5d7147a3d07bddd...a965ca054f39bee46397afca11ae9f1e0c35136b
-packaged_at: 2026-12-29T07:47:17.878705352Z
+        https://github.com/DIYgod/RSSHub/compare/a965ca054f39bee46397afca11ae9f1e0c35136b...4ac20708ab74e21032cd17d4fe07cf50ec71aa89
+packaged_at: 2026-12-30T07:26:58.660934912Z
 reviews:
     - id: 22676
       source:
@@ -634,7 +617,7 @@ reviews:
       fingerprint: sha256:49455a22c2813638cf779faaf5dd90218e195482924a6e13031eabac97941a87
       application_version: 2026.12.9040
       lpk_sha256: 45f5c09239c03587a0f87b4e7f8ae858091c55bf5b0581ceb70d904f914144f7
-      status: waiting
+      status: approved
       created_at: 2026-12-29T07:47:35.289Z
       submitted_at: 2026-12-29T07:47:35.43728345Z
-      checked_at: 2026-12-29T07:47:35.437284111Z
+      checked_at: 2026-12-30T07:24:53.443000055Z
