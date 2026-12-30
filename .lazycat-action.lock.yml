@@ -1,40 +1,39 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9046
-    ref: refs/tags/v2026.12.30-9046.g4ac2070
-    revision: 4ac20708ab74e21032cd17d4fe07cf50ec71aa89
-    tag: v2026.12.30-9046.g4ac2070
-fingerprint: sha256:f3d882b64a2429cb74443c636d06f997eee8f6e645edc781edb33a624e288ffc
-status: submitted
+    version: 2026.12.9048
+    ref: refs/tags/v2026.12.30-9048.gb517420
+    revision: b5174202a01918c7ea4ebe1b88452f0a38d571ed
+    tag: v2026.12.30-9048.gb517420
+fingerprint: sha256:321330398193d7a0cb4bcb051749b4990126e1a938d7a2e2fa2e2a4336b5d3b2
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-4ac20708ab74e21032cd17d4fe07cf50ec71aa89@sha256:f5ad5806eb1adcb9158c571250b05f11860027620daf7f4abd25414a7683faa9
-      source_digest: sha256:f5ad5806eb1adcb9158c571250b05f11860027620daf7f4abd25414a7683faa9
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:d9b39e2eff90438e
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-b5174202a01918c7ea4ebe1b88452f0a38d571ed@sha256:75ea22689fdf0bc407101e2343009fcf686fa41fef8eb12a451c61179753321c
+      source_digest: sha256:75ea22689fdf0bc407101e2343009fcf686fa41fef8eb12a451c61179753321c
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:2837d58442d7b912
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9046
-    lpk_sha256: 3d082371b3224add28d26ea1f1e09ce43cc2e5075519d8c2e445853da199efac
+    version: 2026.12.9048
+    lpk_sha256: 927aa5a8f09dce32825e373e929d9ae767a6e99c1a02f492e5b7a8e634441d4f
     changelog: |-
-        RSSHub update: v2026.12.30-9046.g4ac2070
+        RSSHub update: v2026.12.30-9048.gb517420
 
-        Upstream changes since a965ca0 (12 commits; up to 80 recent non-merge changes):
-        - feat(route): add Supreme People’s Procuratorate of China feeds (#24397) (4ac20708a)
-        - fix(route/costco): handle empty promotion and exhibition lists (#24400) (4948bf727)
-        - feat(route): add costco (#24396) (df3a2bace)
-        - fix(route/yahoo): read article text from the new page layout (#24394) (10afd37fa)
-        - feat(route): add Supreme People’s Court of China feeds (#24393) (fbf8a8b7d)
-        - feat(route): expand Xiamen University School of Economics feeds (#24392) (ec3174f1e)
-        - chore(nix): update dependencies hash to sha256-aexvKlSJiJA+MSjgjkEYp1nqsWAxvsDT3wJhEXYaKmA= (3303ed283)
-        - chore(deps): bump the nix group with 2 updates (#24391) (aa80002eb)
-        - chore(deps): bump re2js from 2.13.0 to 2.13.1 (#24390) (e300f6aa8)
-        - chore(deps): bump lru-cache from 11.6.6 to 11.6.8 (#24389) (fb9bb0a54)
-        - chore(deps): bump notion-to-md from 3.1.10 to 3.1.12 (#24388) (cf84a15a3)
-        - chore(deps): bump hono from 5.0.5 to 5.0.6 in the hono group (#24387) (2e72732d1)
+        Upstream changes since 4ac2070 (11 commits; up to 80 recent non-merge changes):
+        - feat(route): add Fenxian Museum exhibition and news route (#24412) (b5174202a)
+        - chore(deps): bump markdown-it from 15.2.1 to 15.2.2 (#24407) (3480de747)
+        - chore(nix): update dependencies hash to sha256-H9+poEpRCQfj5LDHeinXB0DO+F49m0UMb/Albk8UhKM= (8728d6d3f)
+        - chore(deps): bump the nix group with 2 updates (#24410) (18b4fee24)
+        - feat(route): add NHK Bunken kotoba research (#24411) (37d47dbde)
+        - chore(deps-dev): bump tsdown from 0.23.12 to 0.23.13 (#24409) (c4ce601f7)
+        - chore(deps): bump the proxy-agent group with 3 updates (#24406) (9a9a67a28)
+        - chore(deps): bump postal-mime from 4.3.0 to 4.3.1 (#24408) (b98de2086)
+        - chore(deps): bump peter-evans/dockerhub-description from 5.0.0 to 5.0.1 (#24405) (ffc777fac)
+        - chore(deps): bump @hono/zod-openapi (#24403) (9b31c1cab)
+        - chore(deps): bump amannn/action-semantic-pull-request (#24404) (305412312)
 
-        https://github.com/DIYgod/RSSHub/compare/a965ca054f39bee46397afca11ae9f1e0c35136b...4ac20708ab74e21032cd17d4fe07cf50ec71aa89
-packaged_at: 2026-12-30T07:26:58.660934912Z
+        https://github.com/DIYgod/RSSHub/compare/4ac20708ab74e21032cd17d4fe07cf50ec71aa89...b5174202a01918c7ea4ebe1b88452f0a38d571ed
+packaged_at: 2026-12-30T19:59:27.933588349Z
 reviews:
     - id: 22676
       source:
