@@ -1,39 +1,30 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9048
-    ref: refs/tags/v2026.12.30-9048.gb517420
-    revision: b5174202a01918c7ea4ebe1b88452f0a38d571ed
-    tag: v2026.12.30-9048.gb517420
-fingerprint: sha256:321330398193d7a0cb4bcb051749b4990126e1a938d7a2e2fa2e2a4336b5d3b2
-status: submitted
+    version: 2026.12.9050
+    ref: refs/tags/v2026.12.31-9050.g45a6c9d
+    revision: 45a6c9dbea763f925ad005ec80b564af00d5f2c1
+    tag: v2026.12.31-9050.g45a6c9d
+fingerprint: sha256:e4261bfdef530dd0b77551acc8ec52879e09c6db1661d1794ee9189c7582ce29
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-b5174202a01918c7ea4ebe1b88452f0a38d571ed@sha256:75ea22689fdf0bc407101e2343009fcf686fa41fef8eb12a451c61179753321c
-      source_digest: sha256:75ea22689fdf0bc407101e2343009fcf686fa41fef8eb12a451c61179753321c
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:2837d58442d7b912
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-45a6c9dbea763f925ad005ec80b564af00d5f2c1@sha256:35853edac4028c064dcce76d808b5942717f37022a3503752ca41e5ab4f37cbe
+      source_digest: sha256:35853edac4028c064dcce76d808b5942717f37022a3503752ca41e5ab4f37cbe
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:18cfb61c6689d35b
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9048
-    lpk_sha256: 927aa5a8f09dce32825e373e929d9ae767a6e99c1a02f492e5b7a8e634441d4f
+    version: 2026.12.9050
+    lpk_sha256: ccfcac497e1eefad1a93d7badb2ae34875d1f77d98a8d0feca926dbf57e461cd
     changelog: |-
-        RSSHub update: v2026.12.30-9048.gb517420
+        RSSHub update: v2026.12.31-9050.g45a6c9d
 
-        Upstream changes since 4ac2070 (11 commits; up to 80 recent non-merge changes):
-        - feat(route): add Fenxian Museum exhibition and news route (#24412) (b5174202a)
-        - chore(deps): bump markdown-it from 15.2.1 to 15.2.2 (#24407) (3480de747)
-        - chore(nix): update dependencies hash to sha256-H9+poEpRCQfj5LDHeinXB0DO+F49m0UMb/Albk8UhKM= (8728d6d3f)
-        - chore(deps): bump the nix group with 2 updates (#24410) (18b4fee24)
-        - feat(route): add NHK Bunken kotoba research (#24411) (37d47dbde)
-        - chore(deps-dev): bump tsdown from 0.23.12 to 0.23.13 (#24409) (c4ce601f7)
-        - chore(deps): bump the proxy-agent group with 3 updates (#24406) (9a9a67a28)
-        - chore(deps): bump postal-mime from 4.3.0 to 4.3.1 (#24408) (b98de2086)
-        - chore(deps): bump peter-evans/dockerhub-description from 5.0.0 to 5.0.1 (#24405) (ffc777fac)
-        - chore(deps): bump @hono/zod-openapi (#24403) (9b31c1cab)
-        - chore(deps): bump amannn/action-semantic-pull-request (#24404) (305412312)
+        Upstream changes since b517420 (2 commits; up to 80 recent non-merge changes):
+        - fix(route/greasyfork): use JSON API for script lists (#24414) (45a6c9dbe)
+        - fix(route/nowcoder): fix empty jobcenter route (#24413) (d4e2ec3d3)
 
-        https://github.com/DIYgod/RSSHub/compare/4ac20708ab74e21032cd17d4fe07cf50ec71aa89...b5174202a01918c7ea4ebe1b88452f0a38d571ed
-packaged_at: 2026-12-30T19:59:27.933588349Z
+        https://github.com/DIYgod/RSSHub/compare/b5174202a01918c7ea4ebe1b88452f0a38d571ed...45a6c9dbea763f925ad005ec80b564af00d5f2c1
+packaged_at: 2026-12-31T07:31:08.542377696Z
 reviews:
     - id: 22676
       source:
@@ -630,10 +621,11 @@ reviews:
       fingerprint: sha256:f3d882b64a2429cb74443c636d06f997eee8f6e645edc781edb33a624e288ffc
       application_version: 2026.12.9046
       lpk_sha256: 3d082371b3224add28d26ea1f1e09ce43cc2e5075519d8c2e445853da199efac
-      status: waiting
+      status: canceled
+      reason: 开发者提交新的审核，系统自动取消旧审核
       created_at: 2026-12-30T07:27:19.413Z
       submitted_at: 2026-12-30T07:27:19.58606318Z
-      checked_at: 2026-12-30T07:27:19.586064014Z
+      checked_at: 2026-12-31T07:29:06.61016469Z
     - id: 26876
       source:
         kind: git
