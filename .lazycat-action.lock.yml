@@ -1,37 +1,29 @@
 version: 2
 source:
     kind: git
-    version: 2026.12.9052
-    ref: refs/tags/v2026.12.31-9052.g609e719
-    revision: 609e7195917757281970774d1346bd67b79825a6
-    tag: v2026.12.31-9052.g609e719
-fingerprint: sha256:91c3fe5b8f956052e45e86534d97cca499f579dc074711712b56019f252d1a74
-status: submitted
+    version: 2027.1.9053
+    ref: refs/tags/v2027.1.1-9053.gaa23dc1
+    revision: aa23dc1ca9476a3a5ba1816f2f212ca8ed1fc55a
+    tag: v2027.1.1-9053.gaa23dc1
+fingerprint: sha256:64f8c7608ba064507ee7828bc478a3230036e6e46f7eb44ff6a3b08ca13f22ac
+status: packaged
 images:
     - id: rsshub
-      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-609e7195917757281970774d1346bd67b79825a6@sha256:b12395da38ba74d62b257abbbbecf5b05f642a0bb7381206b1f1482c8f0ba6b5
-      source_digest: sha256:b12395da38ba74d62b257abbbbecf5b05f642a0bb7381206b1f1482c8f0ba6b5
-      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:1177c5636d376567
+      source_ref: ghcr.io/diygod/rsshub:chromium-bundled-aa23dc1ca9476a3a5ba1816f2f212ca8ed1fc55a@sha256:377c5d075148df35b76c91378ff22dbd59085961b61c196eeee637049849bd0f
+      source_digest: sha256:377c5d075148df35b76c91378ff22dbd59085961b61c196eeee637049849bd0f
+      runtime_ref: registry.lazycat.cloud/peter/diygod/rsshub:e1b08808582ac3c1
 application:
     package: cloud.lazycat.app.rsshub
-    version: 2026.12.9052
-    lpk_sha256: d72ea6d041bce9fdcbbb7725803246b28c8a02f4ab8ce89b6426ad5864c09d1e
+    version: 2027.1.9053
+    lpk_sha256: 6ec8b609a7df19a2fd88198bda57cb22eda588b2f9499e5e1f54f47bd328ec7a
     changelog: |-
-        RSSHub update: v2026.12.31-9052.g609e719
+        RSSHub update: v2027.1.1-9053.gaa23dc1
 
-        Upstream changes since 45a6c9d (9 commits; up to 80 recent non-merge changes):
-        - fix(route/latepost): support the redesigned site (#24420) (609e71959)
-        - feat(docker): publish an experimental image that runs on Bun (9a3209545)
-        - test(docker): check more of what a runtime can lose silently (84ebda60f)
-        - chore(nix): update dependencies hash to sha256-hGicseJmUQ8ZGu9VQha2E5H+LtzK9y7qWKknyOz8kDE= (af3fc8036)
-        - chore(deps): bump devenv from `0b103b2` to `3e7e694` in the nix group (#24418) (124def10e)
-        - chore(deps): bump rate-limiter-flexible from 11.9.0 to 11.10.0 (#24417) (bef7b49f2)
-        - chore(deps): bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.14 (#24419) (a89286486)
-        - chore(deps-dev): bump knip from 6.58.0 to 6.59.0 (#24416) (9b6b253cf)
-        - chore(deps): bump markdown-it-footnote from 4.1.0 to 4.2.0 (#24415) (204f036e9)
+        Upstream changes since 609e719 (1 commits; up to 80 recent non-merge changes):
+        - fix(route/zju): support the redesigned cst site (#24427) (aa23dc1ca)
 
-        https://github.com/DIYgod/RSSHub/compare/45a6c9dbea763f925ad005ec80b564af00d5f2c1...609e7195917757281970774d1346bd67b79825a6
-packaged_at: 2026-12-31T20:19:13.966690818Z
+        https://github.com/DIYgod/RSSHub/compare/609e7195917757281970774d1346bd67b79825a6...aa23dc1ca9476a3a5ba1816f2f212ca8ed1fc55a
+packaged_at: 2027-01-01T07:45:34.295344589Z
 reviews:
     - id: 22676
       source:
@@ -658,10 +650,11 @@ reviews:
       fingerprint: sha256:e4261bfdef530dd0b77551acc8ec52879e09c6db1661d1794ee9189c7582ce29
       application_version: 2026.12.9050
       lpk_sha256: ccfcac497e1eefad1a93d7badb2ae34875d1f77d98a8d0feca926dbf57e461cd
-      status: waiting
+      status: canceled
+      reason: 开发者提交新的审核，系统自动取消旧审核
       created_at: 2026-12-31T07:31:28.775Z
       submitted_at: 2026-12-31T07:31:28.934570503Z
-      checked_at: 2026-12-31T07:31:28.934570904Z
+      checked_at: 2027-01-01T07:43:35.997640032Z
     - id: 27026
       source:
         kind: git
